@@ -1,0 +1,108 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Detectron</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&amp;display=swap" rel="stylesheet" />
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-red-100">
+    <!-- Header Section -->
+    <header class="bg-red-600 text-white py-4">
+        <div class="container mx-auto flex justify-between items-center px-4">
+            <div class="flex items-center">
+                <img alt="Detectron Logo" class="h-8 mr-2" height="50" src="https://storage.googleapis.com/a1aa/image/CFipnfepksmtl0NhwfyS94QV8obRURfeQ4J2XYjen825zfp9JA.jpg" width="50" />
+                <span class="text-2xl font-bold">Detectron</span>
+            </div>
+            <nav class="hidden md:flex space-x-4">
+                <a class="hover:underline" href="{{ url_for('about_us') }}">About Us</a>
+                <div class="relative group">
+                    <div class="absolute hidden group-hover:block bg-white text-black mt-1 rounded shadow-lg">
+                        <a class="block px-4 py-2 hover:bg-gray-200" href="#">Tool 1</a>
+                        <a class="block px-4 py-2 hover:bg-gray-200" href="#">Tool 2</a>
+                    </div>
+                </div>
+                <a class="hover:underline" href="{{ url_for('contact_us') }}">Contact Us</a>
+            </nav>
+            <div class="flex items-center space-x-4">
+                
+                <!-- Update href using url_for() for dynamic route resolution -->
+                <a class="bg-white text-red-600 px-4 py-2 rounded hover:bg-gray-200" href="{{ url_for('login') }}">Log In</a>
+                <a class="bg-white text-red-600 px-4 py-2 rounded hover:bg-gray-200" href="{{ url_for('register') }}">Sign Up</a>
+            </div>
+        </div>
+    </header>
+
+
+
+    <!-- Main Section -->
+    <main class="text-center py-16 bg-red-100">
+        <h1 class="text-4xl font-bold text-red-800">One stop shop for all your electronic components!</h1>
+        <p class="text-lg text-red-700 mt-2">Detectron is a marketplace for distributors of semiconductors and electronic components</p>
+
+        <!-- Search Section -->
+        <div class="mt-8 flex justify-center items-center space-x-2">
+            <input class="px-4 py-2 rounded-l-full border border-red-600 w-1/2" placeholder="Lookup transistors, resistors, capacitors..." type="text" id="Textboxid" />
+            <button onclick="searchDevice()" class="px-4 py-2 bg-red-600 text-white rounded-r-full">Search</button>
+            <label class="bg-red-600 text-white px-4 py-2 rounded cursor-pointer hover:bg-red-700" for="upload">Upload Image</label>
+            <input class="hidden" id="upload" type="file" />
+        </div>
+
+        <!-- Stats Section -->
+        <div class="flex justify-center space-x-8 mt-16">
+            <div class="text-center">
+                <i class="fas fa-chart-line text-4xl text-red-800"></i>
+                <p class="text-xl font-bold text-red-800 mt-2">35+</p>
+                <p class="text-red-700">Years Of Sales &amp; Marketing Experience</p>
+            </div>
+            <div class="text-center">
+                <i class="fas fa-boxes text-4xl text-red-800"></i>
+                <p class="text-xl font-bold text-red-800 mt-2">8M+</p>
+                <p class="text-red-700">Electronic Components Live Inventory</p>
+            </div>
+            <div class="text-center">
+                <i class="fas fa-industry text-4xl text-red-800"></i>
+                <p class="text-xl font-bold text-red-800 mt-2">7000+</p>
+                <p class="text-red-700">Electronic Manufacturers</p>
+            </div>
+            <div class="text-center">
+                <i class="fas fa-truck text-4xl text-red-800"></i>
+                <p class="text-xl font-bold text-red-800 mt-2">10+</p>
+                <p class="text-red-700">Live Inventory Suppliers</p>
+            </div>
+        </div>
+    </main>
+</body>
+
+<!-- JavaScript for Search Functionality -->
+<script>
+    // This function will be called when the image is uploaded
+    document.getElementById('upload').addEventListener('change', function (event) {
+        const file = event.target.files[0];
+        if (file) {
+            // Extract the name without the extension
+            const fileName = file.name.split('.')[0]; // This removes the file extension
+            document.getElementById('Textboxid').value = fileName; // Set the file name to the search box
+        }
+    });
+
+    // This function will handle the search
+    function searchDevice() {
+        const deviceName = document.getElementById('Textboxid').value;
+
+        if (deviceName.trim() !== '') {
+            // Redirect to the simulation results page with the device name as a query parameter
+            window.location.href = `/simulation-results?device_name=${encodeURIComponent(deviceName)}`;
+        } else {
+            alert('Please enter a device name.');
+        }
+    }
+</script>
+</html>

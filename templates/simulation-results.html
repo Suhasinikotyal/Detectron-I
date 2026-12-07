@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulation Results</title>
+
+    <style>
+        /* General page styling */
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f4f7fa;
+            padding: 30px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+            font-size: 2.5em;
+            font-weight: bold;
+            margin-bottom: 40px;
+        }
+
+        .error-message {
+            color: red;
+            text-align: center;
+            font-weight: bold;
+            font-size: 1.2em;
+            margin-bottom: 30px;
+        }
+
+        /* Cards container */
+        .cards-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-evenly;
+            margin-top: 20px;
+        }
+
+        .card {
+            background-color: #fff;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+            padding: 20px;
+            margin: 15px;
+            width: 250px;
+            text-align: center;
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+            border: 1px solid #ddd;
+            opacity: 0;
+            animation: fadeInUp 0.5s forwards;
+            overflow: hidden;
+        }
+
+            .card h3 {
+                color: #333;
+                font-size: 1.4em;
+                margin-bottom: 15px;
+                font-weight: bold;
+                text-transform: uppercase;
+                letter-spacing: 0.5px;
+            }
+
+            .card p {
+                font-size: 1.2em;
+                color: #555;
+            }
+
+            .card:hover {
+                transform: translateY(-10px);
+                box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+                cursor: pointer;
+            }
+
+                /* Card hover effects */
+                .card:hover h3 {
+                    color: #1e90ff; /* Change title color on hover */
+                }
+
+        @keyframes fadeInUp {
+            0% {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Chart Container */
+        .chart-container {
+            width: 80%;
+            margin: 50px auto;
+            border-radius: 10px;
+            border: 2px solid #ddd;
+            padding: 20px;
+            background-color: #fff;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .chart-header {
+            text-align: center;
+            margin-bottom: 20px;
+            font-size: 1.6em;
+            color: #333;
+            font-weight: bold;
+        }
+
+        /* Media query for responsiveness */
+        @media (max-width: 768px) {
+            .cards-container {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .card {
+                width: 80%;
+                margin-bottom: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>Simulation Results</h1>
+
+    <!-- Error Message if no device is found -->
+    {% if error_message %}
+    <div class="error-message">{{ error_message }}</div>
+    {% endif %}
+
+    <!-- Display Devices in Cards -->
+    <div class="cards-container">
+        {% for device in devices %}
+        {% for column, value in device.items() %}
+        <div class="card">
+            <h3>{{ column }}</h3>  <!-- Column Header -->
+            <p>{{ value }}</p>    <!-- Row Value -->
+        </div>
+        {% endfor %}
+
+        <!-- Add Buy Online and YouTube Cards Dynamically -->
+        <div class="card">
+            <h3>Buy {{ device.Component_Name }} Online</h3>
+            <p>Click below to buy this device from online marketplaces:</p>
+            <a href="https://www.example.com" target="_blank">Buy Now</a> <!-- Replace with actual link -->
+        </div>
+
+        <div class="card">
+            <h3>{{ device.Component_Name }} on YouTube</h3>
+            <p>Find videos related to this device on YouTube:</p>
+            <a href="https://www.youtube.com/results?search_query={{ device.Component_Name | urlencode }}" target="_blank">
+                Search for Videos on YouTube
+            </a>
+
+        </div>
+
+        {% endfor %}
+    </div>
+
+    <!-- Resistance, Voltage, and Current Flow Chart -->
+    <div class="chart-container" id="resistanceChart">
+        <h2 class="chart-header">Resistance, Voltage, and Current Flow</h2>
+        <canvas id="resistanceChartCanvas"></canvas>
+    </div>
+
+    <!-- Price vs Year Pie Chart -->
+    <div class="chart-container" id="priceChart">
+        <h2 class="chart-header">Price vs Year</h2>
+        <canvas id="priceChartCanvas"></canvas>
+    </div>
+
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script>
+        // Function to generate 10 non-negative prices starting from a base value
+        function generateRandomPrices(basePrice, count) {
+            const prices = [];
+            for (let i = 0; i < count; i++) {
+                const randomOffset = Math.random() * 5; // Random increment (0-5 range)
+                const price = Math.max(basePrice + randomOffset * i, 0); // Ensure non-negative
+                prices.push(parseFloat(price.toFixed(2))); // Round to 2 decimal places
+            }
+            return prices;
+        }
+
+        // Extract the base price dynamically from the Flask template (fallback to 10 if undefined)
+        const basePrice = {{ devices[0]['Price (USD)'] | default(10) | float }}; // Base price
+
+        // Generate 10 random prices based on the base price
+        const prices = generateRandomPrices(basePrice, 10);
+
+        // Years: 2014 to 2024 (10 years)
+        const years = Array.from({ length: 10 }, (_, i) => 2014 + i);
+
+        // Generate Random Colors for the Pie Chart
+        function generateRandomColors(count) {
+            return Array.from({ length: count }, () =>
+                `rgba(${Math.floor(Math.random() * 256)},
+                      ${Math.floor(Math.random() * 256)},
+                      ${Math.floor(Math.random() * 256)}, 0.6)`);  // random color
+        }
+
+        const randomColors = generateRandomColors(prices.length);
+
+        // Pie Chart: Price Distribution over Years
+        const priceChart = new Chart(document.getElementById('priceChartCanvas'), {
+            type: 'pie',
+            data: {
+                labels: years,  // X-axis: Years
+                datasets: [{
+                    label: 'Price Distribution (USD)',
+                    data: prices,  // Generated Prices
+                    backgroundColor: randomColors,  // Random colors for each data point
+                    borderColor: randomColors.map(color => color.replace('0.6', '1')), // Darker borders
+                    borderWidth: 1
+                }]
+            },
+            options: {
+                responsive: true,
+                plugins: {
+                    legend: { position: 'top' },
+                    tooltip: {
+                        callbacks: {
+                            label: function (tooltipItem) {
+                                return tooltipItem.label + ': $' + tooltipItem.raw.toFixed(2);
+                            }
+                        }
+                    }
+                }
+            }
+        });
+
+        // Extract Resistance dynamically from Flask template (fallback to 10 if undefined)
+        const resistance = {{ devices[0]['Resistance (Ohms)'] | default(10) | float }};
+        const voltageRange = Array.from({ length: 11 }, (_, i) => 20 + i);  // Voltage: 20V to 30V
+        const currentFlow = voltageRange.map(voltage => voltage / resistance); // Ohm's Law (I = V/R)
+
+        // Line Chart: Current Flow vs Voltage
+        const resistanceChart = new Chart(document.getElementById('resistanceChartCanvas'), {
+            type: 'line',
+            data: {
+                labels: voltageRange,  // X-axis: Voltage values
+                datasets: [{
+                    label: 'Current Flow (A)',
+                    data: currentFlow,  // Y-axis: Current
+                    borderColor: 'rgba(75, 192, 192, 1)',
+                    backgroundColor: 'rgba(75, 192, 192, 0.2)',
+                    fill: false,
+                    tension: 0.1
+                }]
+            },
+            options: {
+                responsive: true,
+                scales: {
+                    x: {
+                        title: { text: 'Voltage (V)', display: true }
+                    },
+                    y: {
+                        title: { text: 'Current (A)', display: true },
+                        beginAtZero: true
+                    }
+                },
+                plugins: {
+                    legend: { display: false },
+                    tooltip: {
+                        callbacks: {
+                            label: function (tooltipItem) {
+                                return 'Current: ' + tooltipItem.raw.toFixed(4) + ' A';
+                            }
+                        }
+                    }
+                }
+            }
+        });
+    </script>
+</body>
+</html>

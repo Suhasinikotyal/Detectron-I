@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Registration Page</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet" />
+</head>
+
+<body class="bg-gray-100 flex items-center justify-center min-h-screen">
+    <div class="container mx-auto px-4">
+        <div class="flex flex-col lg:flex-row items-center justify-center lg:justify-between">
+            <!-- Left Section with Welcome Message -->
+            <div class="w-full lg:w-1/2 mb-8 lg:mb-0">
+                <h1 class="text-4xl font-bold mb-2">Join Detectron</h1>
+                <p class="text-lg text-gray-600 mb-8">Create your account to get started!</p>
+                <img src="https://storage.googleapis.com/a1aa/image/AcVvCfptWrSfQ0VGbKcfgMZPHeBEV5GALCQTFBZPjb3RRWtPB.jpg"
+                     alt="Illustration"
+                     class="w-full max-w-sm mx-auto lg:mx-0"
+                     height="300"
+                     width="400" />
+            </div>
+
+            <!-- Right Section with Registration Form -->
+            <div class="w-full lg:w-1/2 bg-white p-8 rounded-lg shadow-lg">
+                <h2 class="text-2xl font-bold mb-6">Create an account</h2>
+
+                <!-- Error Message if Username Exists -->
+                {% if error %}
+                <div class="mb-4 text-red-600 font-semibold">
+                    {{ error }}
+                </div>
+                {% endif %}
+
+                <form method="POST" action="{{ url_for('register') }}" id="registerForm">
+                    <!-- Username Field -->
+                    <!--<div class="mb-4">
+                        <label class="block text-gray-700" for="username">Username</label>
+                        <input type="text"
+                               name="username"
+                               id="username"
+                               placeholder="Enter Username"
+                               required
+                               class="w-full py-2 px-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-600" />
+                    </div>-->
+
+                    <!-- First Name Field -->
+                    <div class="mb-4">
+                        <label class="block text-gray-700" for="firstName">First Name</label>
+                        <input type="text"
+                               name="firstName"
+                               id="firstName"
+                               placeholder="Enter First Name"
+                               required
+                               class="w-full py-2 px-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-600" />
+                    </div>
+
+                    <!-- Last Name Field -->
+                    <div class="mb-4">
+                        <label class="block text-gray-700" for="lastName">Last Name</label>
+                        <input type="text"
+                               name="lastName"
+                               id="lastName"
+                               placeholder="Enter Last Name"
+                               required
+                               class="w-full py-2 px-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-600" />
+                    </div>
+
+                    <!-- Mobile Number Field -->
+                    <div class="mb-4">
+                        <label class="block text-gray-700" for="mobileNumber">Mobile Number</label>
+                        <input type="text"
+                               name="mobileNumber"
+                               id="mobileNumber"
+                               placeholder="Enter Mobile Number"
+                               required
+                               class="w-full py-2 px-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-600" />
+                    </div>
+
+                    <!-- Password Field -->
+                    <div class="mb-4">
+                        <label class="block text-gray-700" for="password">Password</label>
+                        <input type="password"
+                               name="password"
+                               id="password"
+                               placeholder="Enter Password"
+                               required
+                               class="w-full py-2 px-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-600" />
+                    </div>
+
+                    <!-- Confirm Password Field -->
+                    <div class="mb-4">
+                        <label class="block text-gray-700" for="confirmPassword">Confirm Password</label>
+                        <input type="password"
+                               name="confirmPassword"
+                               id="confirmPassword"
+                               placeholder="Confirm Password"
+                               required
+                               class="w-full py-2 px-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-600" />
+                    </div>
+
+                    <!-- Submit Button -->
+                    <button type="submit"
+                            id="registerButton"
+                            class="w-full py-2 px-4 bg-red-600 text-white rounded-lg mb-4">
+                        Register
+                    </button>
+                </form>
+
+                <!-- Footer Links -->
+                <div class="text-center mt-4">
+                    <p class="text-gray-600">
+                        Already have an account?
+                        <a href="{{ url_for('login') }}" class="text-red-600">Log in here!</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | [Your Website Name]</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet" />
+    <style>
+        /* Global Styling */
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+    </style>
+</head>
+<body class="bg-gray-100">
+    <!-- Header Section -->
+    <header class="bg-blue-600 text-white py-6">
+        <div class="container mx-auto flex justify-between items-center px-4">
+            <div class="flex items-center">
+                <img class="h-12 mr-3" src="https://storage.googleapis.com/a1aa/image/CFipnfepksmtl0NhwfyS94QV8obRURfeQ4J2XYjen825zfp9JA.jpg" alt="Logo">
+                <h1 class="text-2xl font-bold">Detectron</h1>
+            </div>
+            <nav>
+                <ul class="flex space-x-6">
+                    <li><a href="/" class="text-white hover:text-gray-300">Home</a></li>
+                    <li><a href="/aboutus" class="text-white hover:text-gray-300">About Us</a></li>
+                    <li><a href="/contact" class="text-white hover:text-gray-300">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- About Us Section -->
+    <main class="bg-white py-16">
+        <div class="container mx-auto text-center px-4">
+            <h1 class="text-4xl font-semibold text-gray-800">About Us</h1>
+            <p class="text-lg text-gray-600 mt-4 max-w-3xl mx-auto">
+                Welcome to <strong>Detectron</strong>, your trusted partner in electronic components identification.
+            </p>
+            <p class="text-lg text-gray-600 mt-6 max-w-3xl mx-auto">
+                We are passionate about simplifying the process of identifying, analyzing, and understanding electronic components.
+                Whether you're an engineer, student, or hobbyist, our platform is designed to make your work easier, faster, and more accurate.
+            </p>
+            <p class="text-lg text-gray-600 mt-6 max-w-3xl mx-auto">
+                Using advanced AI and image recognition technology, we help you detect electronic components in seconds. Simply upload an image, and our system provides detailed information, including specifications and potential applications.
+            </p>
+
+            <h2 class="text-3xl font-semibold text-gray-800 mt-16">Why Choose Us?</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mt-8">
+                <div class="bg-gray-200 p-8 rounded-xl shadow-lg text-center">
+                    <i class="fas fa-bolt text-red-500 text-4xl mb-4"></i>
+                    <h3 class="text-xl font-semibold text-gray-800">Accurate Detection</h3>
+                    <p class="text-gray-600 mt-2">Our cutting-edge technology ensures precise identification of components.</p>
+                </div>
+                <div class="bg-gray-200 p-8 rounded-xl shadow-lg text-center">
+                    <i class="fas fa-clock text-red-500 text-4xl mb-4"></i>
+                    <h3 class="text-xl font-semibold text-gray-800">Time-Saving</h3>
+                    <p class="text-gray-600 mt-2">Skip the manual search and get instant results.</p>
+                </div>
+                <div class="bg-gray-200 p-8 rounded-xl shadow-lg text-center">
+                    <i class="fas fa-database text-red-500 text-4xl mb-4"></i>
+                    <h3 class="text-xl font-semibold text-gray-800">Comprehensive Database</h3>
+                    <p class="text-gray-600 mt-2">Access detailed datasheets and information for a wide range of components.</p>
+                </div>
+                <div class="bg-gray-200 p-8 rounded-xl shadow-lg text-center">
+                    <i class="fas fa-user-friends text-red-500 text-4xl mb-4"></i>
+                    <h3 class="text-xl font-semibold text-gray-800">User-Friendly</h3>
+                    <p class="text-gray-600 mt-2">Intuitive design for everyone, from beginners to experts.</p>
+                </div>
+            </div>
+
+            <p class="text-lg text-gray-600 mt-8 max-w-3xl mx-auto">
+                At <strong>Detectron</strong>, we are committed to empowering the electronics community by providing reliable tools and resources to support innovation and creativity.
+            </p>
+            <p class="text-lg text-gray-600 mt-4 max-w-3xl mx-auto">
+                Explore our platform today and revolutionize the way you work with electronics!
+            </p>
+        </div>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="bg-blue-600 text-white py-6">
+        <div class="container mx-auto text-center">
+            <p>&copy; <span id="year"></span> [Your Website Name]. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

@@ -1,0 +1,1001 @@
+Device Name,Category,Description,Manufacturer,Model Number,Price (USD),Availability
+Microphone Model 1671,Passive Component,Captures sound signals,Philips,M-84744,536.2,Pre-Order
+Charger Model 4467,Active Component,Converts electrical signals to sound,Analog Devices,M-89577,830.84,Pre-Order
+Capacitor Model 4778,Switch,Adjusts resistance,LG,M-69461,85.05,Pre-Order
+Resistor Model 6269,Power Source,Adjusts resistance,Bosch,M-53762,47.65,In Stock
+Potentiometer Model 9172,Semiconductor Device,Stores magnetic energy,Sony,M-26203,957.58,In Stock
+Switch Model 9449,Output Device,Detects physical phenomena,Philips,M-73953,439.06,Pre-Order
+Capacitor Model 5794,Passive Component,Manually controls circuits,STMicroelectronics,M-81458,367.61,In Stock
+Transistor Model 2307,Energy Source,Amplifies signals,Analog Devices,M-24361,473.01,Out of Stock
+Switch Model 4139,Integrated Circuit,Electromechanical switch,LG,M-18313,530.17,In Stock
+Battery Model 9388,Active Component,Detects physical phenomena,Philips,M-66812,23.63,Out of Stock
+LCD Display Model 1830,Control Device,Electromechanical switch,Samsung,M-48859,799.03,In Stock
+Potentiometer Model 1131,Active Component,Controls systems in IoT and embedded projects,Honeywell,M-36900,755.65,In Stock
+LED Model 5714,Safety Device,Amplifies signals,STMicroelectronics,M-44758,292.73,Pre-Order
+Capacitor Model 4936,Actuator,Electromechanical switch,LG,M-44574,132.67,Pre-Order
+Inverter Model 6945,Integrated Circuit,Electromechanical switch,Philips,M-59100,148.8,Out of Stock
+Thermostat Model 8305,Energy Source,Adjusts resistance,Philips,M-21099,426.73,Pre-Order
+Inverter Model 7385,Semiconductor Device,Adjusts resistance,Panasonic,M-58018,124.09,Pre-Order
+Speaker Model 7766,Cooling Device,Amplifies signals,Philips,M-34093,714.16,In Stock
+Bluetooth Module Model 9636,Actuator,Allows current in one direction,Bosch,M-55187,233.84,Pre-Order
+Wi-Fi Module Model 9987,Input Device,Stores and supplies energy,Philips,M-61150,395.73,In Stock
+Capacitor Model 3432,Passive Component,Controls systems in IoT and embedded projects,Panasonic,M-90873,653.39,Out of Stock
+Sensor Model 6422,Passive Component,Electromechanical switch,Samsung,M-88307,94.7,Pre-Order
+Solar Panel Model 1482,Display,Adjusts resistance,Texas Instruments,M-84774,331.76,In Stock
+Power Supply Model 9607,Communication Module,Stores electrical energy,STMicroelectronics,M-62638,28.88,In Stock
+Sensor Model 9143,Sensor,Controls systems in IoT and embedded projects,Sony,M-81262,650.52,In Stock
+LED Model 4557,Control Device,Stores and supplies energy,Texas Instruments,M-31354,658.46,Out of Stock
+Inverter Model 5421,Sensor,Generates oscillating signals,Philips,M-59606,628.82,Out of Stock
+Switch Model 5837,Sensor,Electromechanical switch,Texas Instruments,M-85012,868.37,In Stock
+Wi-Fi Module Model 3551,Communication Module,Stores magnetic energy,Bosch,M-31858,461.58,Out of Stock
+Charger Model 4464,Display,Electromechanical switch,Sony,M-69483,931.94,In Stock
+Solar Panel Model 5401,Actuator,Converts electrical signals to sound,Bosch,M-29616,219.0,In Stock
+LCD Display Model 7598,Control Device,Limits current flow,STMicroelectronics,M-60725,700.82,In Stock
+Thermostat Model 8053,Energy Source,Controls systems in IoT and embedded projects,Texas Instruments,M-81652,373.66,In Stock
+Battery Model 2060,Input Device,Displays visual information,STMicroelectronics,M-76842,509.53,Pre-Order
+Switch Model 1694,Actuator,Captures sound signals,Analog Devices,M-11823,221.58,Out of Stock
+Microphone Model 5707,Display,Stores electrical energy,Bosch,M-37829,81.81,Pre-Order
+Bluetooth Module Model 1462,Energy Source,Adjusts resistance,LG,M-56808,378.21,In Stock
+Ethernet Module Model 1248,Display,Captures sound signals,Panasonic,M-56941,784.21,Out of Stock
+Connector Model 4771,Switch,Electromechanical switch,STMicroelectronics,M-69958,345.4,Out of Stock
+Relay Model 9843,Control Device,Captures sound signals,STMicroelectronics,M-31710,637.99,In Stock
+Charger Model 9327,Energy Source,Adjusts resistance,Philips,M-69492,974.17,Pre-Order
+Fuse Model 9880,Integrated Circuit,Emits light,Texas Instruments,M-83950,310.21,Pre-Order
+Battery Model 6441,Power Source,Controls systems in IoT and embedded projects,STMicroelectronics,M-59557,61.78,Out of Stock
+Fan Model 1052,Actuator,Limits current flow,Sony,M-24562,928.23,Out of Stock
+Inductor Model 4938,Energy Conversion,Allows current in one direction,LG,M-20454,192.7,Pre-Order
+Inverter Model 9984,Sensor,Manually controls circuits,STMicroelectronics,M-18409,45.29,In Stock
+Resistor Model 7964,Display,Detects physical phenomena,Samsung,M-45024,983.03,Pre-Order
+Connector Model 4544,Safety Device,Stores electrical energy,STMicroelectronics,M-75322,108.14,Out of Stock
+Motor Model 7614,Passive Component,Electromechanical switch,Sony,M-50421,197.69,Out of Stock
+Speaker Model 6332,Safety Device,Manually controls circuits,Texas Instruments,M-12404,749.77,Pre-Order
+LCD Display Model 1400,Power Source,Amplifies signals,Samsung,M-91300,503.26,In Stock
+Circuit Breaker Model 6024,Cooling Device,Adjusts resistance,Honeywell,M-88102,9.61,Pre-Order
+Resistor Model 2931,Integrated Circuit,Stores magnetic energy,Bosch,M-14485,400.95,Pre-Order
+Transistor Model 8411,Display,Allows current in one direction,LG,M-97941,754.81,In Stock
+Fuse Model 9567,Switch,Generates oscillating signals,Samsung,M-32027,228.48,Pre-Order
+LED Model 1959,Integrated Circuit,Amplifies signals,STMicroelectronics,M-80267,625.59,Out of Stock
+Capacitor Model 7172,Integrated Circuit,Stores and supplies energy,Honeywell,M-63058,474.16,Out of Stock
+Charger Model 1559,Safety Device,Stores magnetic energy,Texas Instruments,M-99263,775.27,Out of Stock
+Relay Model 5407,Active Component,Stores magnetic energy,Samsung,M-72639,793.77,In Stock
+Charger Model 6744,Cooling Device,Amplifies signals,Bosch,M-72276,666.91,Out of Stock
+Microcontroller Model 4415,Output Device,Stores and supplies energy,LG,M-87570,221.23,Pre-Order
+Relay Model 8780,Semiconductor Device,Stores and supplies energy,Sony,M-78548,489.91,In Stock
+Relay Model 8236,Active Component,Controls systems in IoT and embedded projects,Bosch,M-89936,718.78,Pre-Order
+LED Model 7557,Sensor,Manually controls circuits,Analog Devices,M-20338,293.73,Out of Stock
+Inductor Model 1777,Energy Source,Stores magnetic energy,Samsung,M-52293,639.08,Out of Stock
+Motor Model 6571,Control Device,Detects physical phenomena,Samsung,M-27144,699.4,Pre-Order
+Charger Model 8826,Energy Conversion,Stores electrical energy,STMicroelectronics,M-10878,858.49,Pre-Order
+Speaker Model 6830,Actuator,Stores and supplies energy,Samsung,M-55268,466.79,Pre-Order
+Switch Model 2911,Cooling Device,Captures sound signals,Honeywell,M-97778,15.77,Out of Stock
+Circuit Breaker Model 2206,Power Source,Converts electrical signals to sound,STMicroelectronics,M-35318,827.83,Out of Stock
+Thermostat Model 1916,Safety Device,Electromechanical switch,Texas Instruments,M-40548,352.57,Pre-Order
+Solar Panel Model 5794,Switch,Controls systems in IoT and embedded projects,Philips,M-19534,279.06,Out of Stock
+Fuse Model 8063,Passive Component,Manually controls circuits,Bosch,M-40818,584.53,In Stock
+Diode Model 3221,Energy Source,Allows current in one direction,Sony,M-64184,36.58,In Stock
+Connector Model 4846,Display,Manually controls circuits,Texas Instruments,M-62463,911.09,Out of Stock
+Oscillator Model 4180,Active Component,Electromechanical switch,LG,M-64227,989.58,In Stock
+Connector Model 2612,Semiconductor Device,Converts electrical signals to sound,Samsung,M-30346,98.99,Pre-Order
+Relay Model 9502,Safety Device,Stores magnetic energy,Samsung,M-47236,635.84,Out of Stock
+LCD Display Model 1864,Integrated Circuit,Detects physical phenomena,Honeywell,M-86093,286.92,Pre-Order
+Oscillator Model 6261,Safety Device,Generates oscillating signals,Philips,M-13458,490.66,In Stock
+Circuit Breaker Model 5367,Integrated Circuit,Detects physical phenomena,STMicroelectronics,M-32151,389.01,Pre-Order
+Bluetooth Module Model 9147,Actuator,Adjusts resistance,Honeywell,M-36318,635.94,Pre-Order
+Switch Model 7597,Switch,Amplifies or switches signals,Sony,M-38924,161.92,Pre-Order
+Inverter Model 2422,Input Device,Stores magnetic energy,Analog Devices,M-24476,209.72,In Stock
+Power Supply Model 8130,Switch,Adjusts resistance,Samsung,M-59112,357.89,Out of Stock
+Microcontroller Model 6565,Output Device,Controls systems in IoT and embedded projects,STMicroelectronics,M-28134,511.83,Out of Stock
+Microphone Model 2270,Energy Source,Controls systems in IoT and embedded projects,Sony,M-71717,643.81,Pre-Order
+Potentiometer Model 2054,Cooling Device,Captures sound signals,Analog Devices,M-68693,793.54,In Stock
+Capacitor Model 6233,Energy Conversion,Converts electrical signals to sound,LG,M-22352,673.34,Pre-Order
+Microcontroller Model 9242,Communication Module,Generates oscillating signals,STMicroelectronics,M-20780,981.74,In Stock
+Connector Model 3130,Active Component,Stores magnetic energy,Texas Instruments,M-54631,954.33,Pre-Order
+Bluetooth Module Model 4123,Active Component,Electromechanical switch,Sony,M-95313,331.1,In Stock
+Diode Model 3915,Passive Component,Stores and supplies energy,STMicroelectronics,M-16392,254.06,Out of Stock
+Bluetooth Module Model 4506,Cooling Device,Detects physical phenomena,Samsung,M-40740,664.29,Pre-Order
+Thermostat Model 4517,Active Component,Stores magnetic energy,Texas Instruments,M-10637,771.31,Pre-Order
+Potentiometer Model 5339,Actuator,Adjusts resistance,Texas Instruments,M-44771,789.8,Pre-Order
+Microcontroller Model 2359,Semiconductor Device,Detects physical phenomena,LG,M-59412,765.68,Pre-Order
+Bluetooth Module Model 3888,Sensor,Detects physical phenomena,Analog Devices,M-11428,50.24,Out of Stock
+Solar Panel Model 1113,Safety Device,Adjusts resistance,Honeywell,M-98742,474.79,Pre-Order
+Fuse Model 5605,Power Source,Converts electrical signals to sound,Analog Devices,M-51399,403.11,In Stock
+Wi-Fi Module Model 5235,Actuator,Stores and supplies energy,STMicroelectronics,M-61529,58.0,Pre-Order
+Connector Model 5190,Control Device,Stores and supplies energy,STMicroelectronics,M-85566,415.6,Pre-Order
+Power Supply Model 2320,Integrated Circuit,Detects physical phenomena,Analog Devices,M-41117,80.46,Pre-Order
+Capacitor Model 6631,Integrated Circuit,Detects physical phenomena,Samsung,M-89417,18.12,In Stock
+Inverter Model 4301,Output Device,Stores and supplies energy,Philips,M-18391,968.12,In Stock
+Inductor Model 5160,Energy Source,Stores and supplies energy,STMicroelectronics,M-53845,408.31,Pre-Order
+Relay Model 1750,Control Device,Detects physical phenomena,LG,M-32328,941.15,Pre-Order
+Microcontroller Model 3677,Energy Source,Manually controls circuits,Philips,M-62697,418.82,Pre-Order
+Amplifier Model 1768,Semiconductor Device,Electromechanical switch,LG,M-93994,854.36,Pre-Order
+Relay Model 1106,Power Source,Displays visual information,Honeywell,M-46531,391.75,In Stock
+Sensor Model 6716,Actuator,Manually controls circuits,LG,M-29651,318.94,Out of Stock
+Ethernet Module Model 4940,Energy Source,Adjusts resistance,Honeywell,M-91660,17.86,In Stock
+Microphone Model 9782,Switch,Stores magnetic energy,Panasonic,M-44716,944.04,Out of Stock
+Resistor Model 9489,Display,Displays visual information,Bosch,M-55212,97.22,In Stock
+Battery Model 6011,Control Device,Converts electrical signals to sound,Honeywell,M-22506,634.28,Out of Stock
+Oscillator Model 3736,Actuator,Displays visual information,Samsung,M-62306,860.33,Pre-Order
+Fuse Model 6051,Switch,Amplifies signals,Samsung,M-72930,61.05,Pre-Order
+Charger Model 6807,Cooling Device,Amplifies signals,Sony,M-90643,393.68,In Stock
+Inductor Model 2134,Active Component,Electromechanical switch,Texas Instruments,M-82026,92.0,Out of Stock
+Bluetooth Module Model 2991,Energy Source,Displays visual information,Analog Devices,M-26706,884.81,In Stock
+Ethernet Module Model 4216,Switch,Stores and supplies energy,STMicroelectronics,M-23937,652.51,Pre-Order
+Solar Panel Model 3453,Switch,Adjusts resistance,Philips,M-48726,575.14,Out of Stock
+Amplifier Model 9882,Display,Captures sound signals,Sony,M-53586,93.79,Out of Stock
+Amplifier Model 3205,Energy Conversion,Stores electrical energy,Panasonic,M-62339,573.92,In Stock
+Bluetooth Module Model 1930,Energy Source,Displays visual information,STMicroelectronics,M-34665,93.72,In Stock
+Transistor Model 5325,Cooling Device,Electromechanical switch,Sony,M-31937,242.57,Pre-Order
+Wi-Fi Module Model 5491,Active Component,Displays visual information,Analog Devices,M-90689,90.9,Pre-Order
+Ethernet Module Model 3495,Input Device,Electromechanical switch,Analog Devices,M-70357,955.52,Pre-Order
+Connector Model 6025,Energy Conversion,Stores magnetic energy,Samsung,M-69365,96.11,In Stock
+Sensor Model 1711,Active Component,Detects physical phenomena,Bosch,M-96591,732.45,In Stock
+Transistor Model 8140,Control Device,Stores electrical energy,Analog Devices,M-46704,181.28,Pre-Order
+Inverter Model 7586,Input Device,Amplifies or switches signals,LG,M-77551,647.74,In Stock
+Transistor Model 6659,Cooling Device,Stores and supplies energy,Analog Devices,M-52726,699.66,Pre-Order
+Bluetooth Module Model 6293,Integrated Circuit,Adjusts resistance,Honeywell,M-78780,32.0,In Stock
+Transistor Model 8431,Passive Component,Limits current flow,Sony,M-13616,827.99,Pre-Order
+Inductor Model 1851,Actuator,Stores and supplies energy,LG,M-69969,10.47,Out of Stock
+Fuse Model 8538,Switch,Controls systems in IoT and embedded projects,STMicroelectronics,M-69894,197.16,Pre-Order
+Relay Model 4711,Communication Module,Stores electrical energy,Analog Devices,M-15258,143.42,Out of Stock
+Inverter Model 2562,Sensor,Generates oscillating signals,STMicroelectronics,M-92851,218.1,Pre-Order
+Amplifier Model 6025,Sensor,Electromechanical switch,Bosch,M-20745,785.48,Out of Stock
+Diode Model 4089,Switch,Detects physical phenomena,LG,M-73175,158.17,Out of Stock
+Motor Model 3166,Control Device,Limits current flow,Honeywell,M-34599,111.86,In Stock
+LED Model 2941,Cooling Device,Stores electrical energy,Samsung,M-15544,913.3,Out of Stock
+Microphone Model 5134,Control Device,Stores electrical energy,Sony,M-58929,340.97,Out of Stock
+Circuit Breaker Model 2476,Input Device,Amplifies signals,Analog Devices,M-22517,460.4,Out of Stock
+LCD Display Model 6417,Control Device,Stores electrical energy,Philips,M-52113,752.84,Out of Stock
+Wi-Fi Module Model 1481,Cooling Device,Amplifies or switches signals,Samsung,M-23191,153.8,In Stock
+Transistor Model 3073,Active Component,Generates oscillating signals,LG,M-83945,160.81,In Stock
+Capacitor Model 3982,Communication Module,Stores and supplies energy,Sony,M-19504,896.31,Out of Stock
+Inductor Model 1978,Active Component,Allows current in one direction,Sony,M-58981,168.9,In Stock
+Battery Model 8649,Sensor,Displays visual information,STMicroelectronics,M-91416,744.58,In Stock
+Switch Model 5349,Semiconductor Device,Electromechanical switch,Samsung,M-28680,734.07,In Stock
+Ethernet Module Model 9430,Energy Source,Captures sound signals,Sony,M-31914,439.26,Pre-Order
+Capacitor Model 1023,Energy Source,Generates oscillating signals,Philips,M-89340,444.86,Pre-Order
+Microphone Model 8751,Energy Conversion,Electromechanical switch,Honeywell,M-31615,225.91,Pre-Order
+Switch Model 7801,Energy Conversion,Stores electrical energy,Panasonic,M-25096,563.69,Pre-Order
+Potentiometer Model 5607,Cooling Device,Amplifies signals,STMicroelectronics,M-20052,904.21,Pre-Order
+Connector Model 3213,Cooling Device,Displays visual information,Bosch,M-25208,133.74,Pre-Order
+Switch Model 2959,Integrated Circuit,Generates oscillating signals,STMicroelectronics,M-36623,543.79,Out of Stock
+Fuse Model 2087,Integrated Circuit,Detects physical phenomena,Samsung,M-34117,909.11,Pre-Order
+Motor Model 7722,Integrated Circuit,Detects physical phenomena,Bosch,M-22858,790.96,Pre-Order
+Thermostat Model 7032,Control Device,Stores electrical energy,Samsung,M-23837,918.87,Pre-Order
+LCD Display Model 2948,Safety Device,Limits current flow,LG,M-41423,229.05,In Stock
+Fuse Model 6786,Power Source,Emits light,Analog Devices,M-26726,436.59,Out of Stock
+Inverter Model 6188,Output Device,Manually controls circuits,Honeywell,M-83061,457.35,In Stock
+Thermostat Model 8778,Energy Source,Electromechanical switch,Analog Devices,M-46015,646.72,In Stock
+Inverter Model 7062,Semiconductor Device,Amplifies signals,Bosch,M-24590,143.64,Pre-Order
+Connector Model 1359,Semiconductor Device,Stores electrical energy,Philips,M-56847,121.23,Out of Stock
+LED Model 8111,Energy Source,Stores magnetic energy,Sony,M-58006,56.22,Pre-Order
+Inverter Model 4151,Cooling Device,Stores and supplies energy,Bosch,M-51365,883.5,Pre-Order
+Relay Model 6890,Output Device,Amplifies signals,STMicroelectronics,M-62197,288.35,Pre-Order
+LED Model 6290,Integrated Circuit,Amplifies signals,Sony,M-66958,896.33,Out of Stock
+Microphone Model 7245,Communication Module,Emits light,Bosch,M-12746,169.52,Pre-Order
+Fuse Model 4689,Communication Module,Electromechanical switch,Philips,M-92207,904.17,Pre-Order
+Circuit Breaker Model 2098,Switch,Manually controls circuits,Bosch,M-31586,733.76,Pre-Order
+Transistor Model 2817,Output Device,Controls systems in IoT and embedded projects,Bosch,M-89650,759.43,Pre-Order
+LED Model 9230,Passive Component,Allows current in one direction,Bosch,M-53558,621.51,Pre-Order
+Microcontroller Model 1729,Power Source,Emits light,STMicroelectronics,M-24902,181.96,Out of Stock
+Circuit Breaker Model 6487,Cooling Device,Adjusts resistance,Sony,M-57149,728.96,Out of Stock
+Amplifier Model 7757,Cooling Device,Limits current flow,STMicroelectronics,M-67796,368.43,In Stock
+Amplifier Model 7883,Integrated Circuit,Emits light,Samsung,M-79770,243.27,Pre-Order
+Wi-Fi Module Model 1552,Switch,Amplifies signals,Sony,M-99056,748.84,In Stock
+Inductor Model 1379,Actuator,Stores electrical energy,Analog Devices,M-21055,548.72,Out of Stock
+LCD Display Model 7725,Communication Module,Converts electrical signals to sound,Philips,M-91057,302.75,Out of Stock
+Bluetooth Module Model 7064,Energy Conversion,Emits light,Philips,M-81109,246.03,Out of Stock
+Microcontroller Model 2712,Energy Source,Manually controls circuits,LG,M-56449,841.53,Pre-Order
+Wi-Fi Module Model 1156,Cooling Device,Stores and supplies energy,Sony,M-44884,373.35,Out of Stock
+Circuit Breaker Model 4884,Control Device,Controls systems in IoT and embedded projects,STMicroelectronics,M-13935,952.43,Pre-Order
+Bluetooth Module Model 4774,Switch,Stores and supplies energy,STMicroelectronics,M-56733,178.59,Pre-Order
+Diode Model 2434,Safety Device,Electromechanical switch,Bosch,M-21007,698.17,Out of Stock
+Resistor Model 8771,Cooling Device,Limits current flow,Bosch,M-13905,692.54,Out of Stock
+LED Model 1890,Input Device,Adjusts resistance,Analog Devices,M-73524,581.01,In Stock
+Oscillator Model 1107,Control Device,Stores electrical energy,Honeywell,M-81771,81.59,In Stock
+LED Model 1118,Active Component,Electromechanical switch,Philips,M-19526,606.27,Pre-Order
+LED Model 9313,Energy Source,Stores magnetic energy,Analog Devices,M-61241,151.37,Out of Stock
+Diode Model 3049,Sensor,Converts electrical signals to sound,Texas Instruments,M-76293,815.39,Pre-Order
+Capacitor Model 9154,Control Device,Displays visual information,Honeywell,M-15183,988.16,Out of Stock
+Solar Panel Model 4066,Energy Conversion,Limits current flow,Sony,M-57905,285.48,Pre-Order
+Fuse Model 2942,Control Device,Displays visual information,Samsung,M-96730,7.49,Out of Stock
+Charger Model 5792,Energy Source,Captures sound signals,Analog Devices,M-59965,929.45,Pre-Order
+Speaker Model 6726,Safety Device,Adjusts resistance,Honeywell,M-55833,874.76,Pre-Order
+Circuit Breaker Model 1680,Integrated Circuit,Displays visual information,Texas Instruments,M-26592,974.45,Pre-Order
+Fan Model 9431,Communication Module,Stores and supplies energy,Samsung,M-39282,338.67,Out of Stock
+Inverter Model 4761,Active Component,Amplifies signals,Philips,M-90179,494.42,Pre-Order
+LCD Display Model 3920,Communication Module,Electromechanical switch,Texas Instruments,M-43245,529.61,Pre-Order
+Ethernet Module Model 1873,Switch,Displays visual information,Sony,M-92400,327.68,Out of Stock
+Speaker Model 6510,Power Source,Limits current flow,STMicroelectronics,M-75454,976.46,Out of Stock
+Relay Model 3460,Communication Module,Displays visual information,Honeywell,M-61749,874.55,Out of Stock
+Fan Model 1726,Display,Converts electrical signals to sound,Honeywell,M-71550,255.45,Out of Stock
+Inductor Model 8646,Input Device,Displays visual information,LG,M-60835,242.89,Pre-Order
+Inverter Model 8314,Power Source,Generates oscillating signals,Honeywell,M-30573,170.43,Pre-Order
+LED Model 2878,Energy Source,Captures sound signals,Panasonic,M-71879,318.95,Out of Stock
+Wi-Fi Module Model 4347,Switch,Allows current in one direction,Panasonic,M-58317,163.55,Out of Stock
+Resistor Model 7278,Sensor,Stores electrical energy,Honeywell,M-15281,745.61,In Stock
+Amplifier Model 7963,Cooling Device,Displays visual information,Analog Devices,M-34090,366.0,Out of Stock
+Charger Model 1072,Power Source,Emits light,Analog Devices,M-26813,42.15,In Stock
+Battery Model 2394,Power Source,Stores magnetic energy,Texas Instruments,M-84487,940.32,Out of Stock
+Amplifier Model 6593,Safety Device,Amplifies or switches signals,LG,M-35777,744.02,In Stock
+Charger Model 4649,Power Source,Detects physical phenomena,Sony,M-25080,419.22,In Stock
+Circuit Breaker Model 7739,Communication Module,Converts electrical signals to sound,LG,M-91068,484.91,Out of Stock
+LED Model 7914,Actuator,Electromechanical switch,Honeywell,M-26766,352.29,Out of Stock
+Microphone Model 6612,Semiconductor Device,Allows current in one direction,LG,M-66689,88.16,In Stock
+Inductor Model 2006,Active Component,Detects physical phenomena,Sony,M-37754,647.73,Pre-Order
+Microcontroller Model 3913,Power Source,Amplifies signals,Bosch,M-37664,183.39,Pre-Order
+Thermostat Model 9286,Energy Source,Amplifies signals,Analog Devices,M-79309,928.47,Out of Stock
+Sensor Model 7840,Switch,Stores electrical energy,Texas Instruments,M-11038,241.92,Pre-Order
+Wi-Fi Module Model 4207,Integrated Circuit,Stores magnetic energy,STMicroelectronics,M-24449,609.52,Out of Stock
+Battery Model 2237,Power Source,Controls systems in IoT and embedded projects,Bosch,M-53092,20.26,Out of Stock
+Wi-Fi Module Model 1007,Active Component,Stores and supplies energy,Analog Devices,M-96325,465.64,Out of Stock
+Bluetooth Module Model 5257,Communication Module,Stores electrical energy,Panasonic,M-21740,620.4,Pre-Order
+Microcontroller Model 8361,Semiconductor Device,Stores and supplies energy,Texas Instruments,M-54217,291.49,Pre-Order
+Speaker Model 5901,Active Component,Amplifies or switches signals,Analog Devices,M-71225,54.22,Out of Stock
+Bluetooth Module Model 8361,Actuator,Amplifies signals,STMicroelectronics,M-33741,906.96,Pre-Order
+Inductor Model 8302,Energy Source,Adjusts resistance,Sony,M-30188,994.51,Pre-Order
+Fuse Model 5345,Communication Module,Stores magnetic energy,Honeywell,M-74097,489.27,In Stock
+Transistor Model 2773,Safety Device,Displays visual information,LG,M-55783,3.85,Pre-Order
+Fan Model 7481,Sensor,Converts electrical signals to sound,STMicroelectronics,M-31330,537.27,Out of Stock
+Inductor Model 6638,Communication Module,Detects physical phenomena,Bosch,M-70303,619.57,In Stock
+Oscillator Model 2340,Output Device,Electromechanical switch,Samsung,M-64050,291.87,Pre-Order
+Fan Model 4732,Switch,Converts electrical signals to sound,LG,M-99254,932.34,Out of Stock
+Inductor Model 4317,Output Device,Amplifies signals,LG,M-48969,91.63,Pre-Order
+Relay Model 2680,Sensor,Detects physical phenomena,Samsung,M-53827,875.51,Pre-Order
+Bluetooth Module Model 7760,Semiconductor Device,Detects physical phenomena,LG,M-42100,823.04,In Stock
+Switch Model 5368,Sensor,Controls systems in IoT and embedded projects,Panasonic,M-91316,16.75,In Stock
+Capacitor Model 5010,Switch,Allows current in one direction,Honeywell,M-45062,268.25,In Stock
+Charger Model 7242,Switch,Converts electrical signals to sound,STMicroelectronics,M-40412,982.69,Out of Stock
+Connector Model 5681,Switch,Stores and supplies energy,Bosch,M-18266,231.29,Pre-Order
+LCD Display Model 4606,Integrated Circuit,Amplifies signals,Philips,M-99343,578.74,In Stock
+Charger Model 4559,Display,Stores magnetic energy,Honeywell,M-53248,103.78,Pre-Order
+LED Model 2692,Active Component,Stores and supplies energy,Honeywell,M-91235,734.2,Pre-Order
+Diode Model 6350,Actuator,Limits current flow,Texas Instruments,M-72896,89.58,Out of Stock
+Solar Panel Model 5378,Display,Emits light,Analog Devices,M-21570,270.44,Out of Stock
+Amplifier Model 4442,Input Device,Amplifies or switches signals,Panasonic,M-51191,329.73,Pre-Order
+Inductor Model 9709,Active Component,Stores electrical energy,STMicroelectronics,M-47490,685.81,Out of Stock
+Wi-Fi Module Model 8787,Safety Device,Stores electrical energy,Samsung,M-55590,162.75,In Stock
+LCD Display Model 5829,Actuator,Detects physical phenomena,Analog Devices,M-25347,896.11,Out of Stock
+Speaker Model 6539,Input Device,Manually controls circuits,LG,M-93776,951.73,Pre-Order
+Microphone Model 3047,Communication Module,Adjusts resistance,Samsung,M-69855,648.54,Out of Stock
+Motor Model 1423,Input Device,Converts electrical signals to sound,Panasonic,M-56799,609.04,In Stock
+Speaker Model 5318,Input Device,Stores magnetic energy,Bosch,M-93392,960.7,In Stock
+Capacitor Model 1942,Safety Device,Detects physical phenomena,Sony,M-13347,238.89,Pre-Order
+Ethernet Module Model 7388,Control Device,Amplifies signals,Texas Instruments,M-66629,829.44,In Stock
+Connector Model 6504,Integrated Circuit,Generates oscillating signals,Philips,M-67129,945.47,Out of Stock
+Speaker Model 3639,Safety Device,Electromechanical switch,Honeywell,M-81841,693.27,In Stock
+Diode Model 2442,Power Source,Stores and supplies energy,Philips,M-95594,551.84,Pre-Order
+Amplifier Model 6920,Switch,Adjusts resistance,Bosch,M-64348,91.02,Out of Stock
+Wi-Fi Module Model 5396,Cooling Device,Emits light,Texas Instruments,M-96416,671.08,In Stock
+Battery Model 7709,Control Device,Allows current in one direction,Sony,M-55806,159.36,In Stock
+Fan Model 2917,Control Device,Amplifies or switches signals,Analog Devices,M-79367,572.57,Out of Stock
+Diode Model 7694,Input Device,Limits current flow,Bosch,M-91008,264.98,In Stock
+Ethernet Module Model 5742,Cooling Device,Allows current in one direction,Texas Instruments,M-82376,470.1,In Stock
+Charger Model 3305,Semiconductor Device,Amplifies or switches signals,Honeywell,M-85829,184.59,Pre-Order
+Sensor Model 6071,Sensor,Manually controls circuits,Panasonic,M-92281,743.61,Pre-Order
+Speaker Model 2334,Output Device,Allows current in one direction,Analog Devices,M-34836,931.17,Pre-Order
+Resistor Model 2883,Display,Adjusts resistance,Philips,M-52801,736.05,In Stock
+Potentiometer Model 7600,Power Source,Controls systems in IoT and embedded projects,Panasonic,M-10946,340.53,Out of Stock
+LED Model 3995,Display,Controls systems in IoT and embedded projects,Philips,M-85965,918.54,In Stock
+Diode Model 8176,Active Component,Stores magnetic energy,Honeywell,M-74192,30.11,In Stock
+Transistor Model 6512,Switch,Limits current flow,Bosch,M-96733,579.81,Out of Stock
+Speaker Model 1114,Cooling Device,Electromechanical switch,Panasonic,M-22071,332.63,Out of Stock
+Transistor Model 8712,Display,Allows current in one direction,Panasonic,M-60444,39.02,In Stock
+Motor Model 9748,Energy Source,Controls systems in IoT and embedded projects,Texas Instruments,M-14314,941.18,Out of Stock
+Microphone Model 1174,Communication Module,Stores and supplies energy,Honeywell,M-61680,420.52,In Stock
+Motor Model 6883,Communication Module,Limits current flow,Honeywell,M-46062,809.69,Pre-Order
+Ethernet Module Model 6258,Power Source,Emits light,Sony,M-95292,833.48,In Stock
+Fan Model 7926,Sensor,Limits current flow,Sony,M-43443,723.62,Out of Stock
+Fan Model 7642,Safety Device,Generates oscillating signals,Texas Instruments,M-37488,409.27,Pre-Order
+LCD Display Model 7963,Output Device,Stores magnetic energy,LG,M-66468,689.79,In Stock
+Speaker Model 2177,Energy Conversion,Stores magnetic energy,Analog Devices,M-82736,786.72,Out of Stock
+Fuse Model 3097,Active Component,Electromechanical switch,Sony,M-34236,781.76,In Stock
+LCD Display Model 8205,Switch,Captures sound signals,Samsung,M-99486,471.42,In Stock
+Bluetooth Module Model 7002,Control Device,Converts electrical signals to sound,Samsung,M-49496,822.62,In Stock
+Resistor Model 7155,Communication Module,Stores electrical energy,Analog Devices,M-48230,46.18,Pre-Order
+Microcontroller Model 1040,Output Device,Detects physical phenomena,Analog Devices,M-97141,795.17,Out of Stock
+LED Model 4341,Control Device,Detects physical phenomena,Bosch,M-80767,241.92,Out of Stock
+Microcontroller Model 1005,Control Device,Manually controls circuits,Panasonic,M-90015,874.38,Pre-Order
+Wi-Fi Module Model 2254,Passive Component,Manually controls circuits,STMicroelectronics,M-57895,723.23,Out of Stock
+Fan Model 8931,Active Component,Allows current in one direction,Panasonic,M-90393,857.21,Pre-Order
+Thermostat Model 3753,Energy Source,Controls systems in IoT and embedded projects,Bosch,M-30222,793.24,Out of Stock
+Relay Model 4195,Active Component,Adjusts resistance,Samsung,M-52773,623.39,Out of Stock
+Battery Model 5407,Sensor,Amplifies or switches signals,STMicroelectronics,M-41859,864.97,Pre-Order
+Microcontroller Model 2684,Energy Conversion,Converts electrical signals to sound,Analog Devices,M-93175,954.66,Pre-Order
+Sensor Model 2190,Integrated Circuit,Stores magnetic energy,Samsung,M-45347,701.7,Pre-Order
+Fuse Model 7208,Switch,Emits light,Analog Devices,M-64277,29.66,Out of Stock
+Fuse Model 1528,Passive Component,Limits current flow,Analog Devices,M-33132,243.11,In Stock
+LCD Display Model 7593,Switch,Amplifies or switches signals,Panasonic,M-81378,590.22,Out of Stock
+Capacitor Model 4133,Actuator,Adjusts resistance,Honeywell,M-55547,562.39,Out of Stock
+Oscillator Model 2022,Actuator,Manually controls circuits,Texas Instruments,M-31945,6.42,In Stock
+Connector Model 6245,Passive Component,Generates oscillating signals,Panasonic,M-17500,80.84,In Stock
+Circuit Breaker Model 9866,Control Device,Stores and supplies energy,Bosch,M-28083,173.98,Pre-Order
+Relay Model 6030,Communication Module,Electromechanical switch,STMicroelectronics,M-34247,168.81,Out of Stock
+Connector Model 9749,Semiconductor Device,Displays visual information,Samsung,M-90992,465.81,Pre-Order
+Power Supply Model 2624,Energy Conversion,Stores and supplies energy,Texas Instruments,M-59042,506.57,Out of Stock
+Power Supply Model 5775,Passive Component,Generates oscillating signals,LG,M-10129,266.18,Pre-Order
+Bluetooth Module Model 6640,Cooling Device,Adjusts resistance,LG,M-25832,808.46,Pre-Order
+Inductor Model 1474,Communication Module,Detects physical phenomena,Samsung,M-76701,337.86,Pre-Order
+Motor Model 9280,Power Source,Emits light,Analog Devices,M-33395,66.57,Out of Stock
+Microcontroller Model 2378,Output Device,Converts electrical signals to sound,STMicroelectronics,M-62614,778.62,Out of Stock
+Inductor Model 2273,Communication Module,Converts electrical signals to sound,STMicroelectronics,M-47155,305.54,Out of Stock
+Capacitor Model 5299,Actuator,Adjusts resistance,Panasonic,M-60622,765.61,In Stock
+Relay Model 5254,Active Component,Stores and supplies energy,Analog Devices,M-92799,53.96,In Stock
+Switch Model 1715,Sensor,Detects physical phenomena,Panasonic,M-48464,832.67,Out of Stock
+Solar Panel Model 4612,Display,Stores electrical energy,Analog Devices,M-79187,351.79,Out of Stock
+Resistor Model 2446,Energy Source,Stores electrical energy,Samsung,M-98408,507.46,Pre-Order
+Solar Panel Model 9826,Power Source,Electromechanical switch,Texas Instruments,M-44050,991.87,Out of Stock
+Relay Model 2468,Display,Stores magnetic energy,Panasonic,M-97764,716.61,Pre-Order
+Relay Model 6872,Energy Conversion,Limits current flow,Texas Instruments,M-31663,934.3,In Stock
+Switch Model 6622,Display,Controls systems in IoT and embedded projects,Analog Devices,M-61193,374.92,Pre-Order
+Ethernet Module Model 4031,Integrated Circuit,Controls systems in IoT and embedded projects,Honeywell,M-99589,826.92,Pre-Order
+Inductor Model 1151,Display,Converts electrical signals to sound,LG,M-20254,986.12,In Stock
+Oscillator Model 1936,Switch,Amplifies signals,Texas Instruments,M-50496,88.84,Pre-Order
+Fuse Model 4355,Output Device,Electromechanical switch,Sony,M-62812,437.33,Out of Stock
+Amplifier Model 9879,Semiconductor Device,Converts electrical signals to sound,Analog Devices,M-35064,639.88,In Stock
+Connector Model 2226,Input Device,Stores magnetic energy,Bosch,M-58662,938.54,In Stock
+Potentiometer Model 9001,Active Component,Adjusts resistance,Samsung,M-74952,166.75,Pre-Order
+Circuit Breaker Model 3544,Sensor,Manually controls circuits,Analog Devices,M-73372,517.69,In Stock
+Relay Model 3556,Output Device,Displays visual information,Texas Instruments,M-89879,575.93,In Stock
+Bluetooth Module Model 3119,Active Component,Displays visual information,Texas Instruments,M-66681,75.9,In Stock
+Inverter Model 6652,Cooling Device,Electromechanical switch,Texas Instruments,M-75840,17.27,Pre-Order
+Diode Model 4519,Safety Device,Detects physical phenomena,Philips,M-44189,474.76,Out of Stock
+Fuse Model 7769,Safety Device,Controls systems in IoT and embedded projects,LG,M-33471,240.64,Pre-Order
+Microphone Model 4903,Switch,Controls systems in IoT and embedded projects,Texas Instruments,M-53829,219.87,Out of Stock
+Potentiometer Model 6027,Display,Electromechanical switch,STMicroelectronics,M-91338,721.99,Out of Stock
+Fuse Model 3239,Energy Source,Displays visual information,STMicroelectronics,M-77801,643.76,Pre-Order
+Speaker Model 7053,Actuator,Allows current in one direction,Analog Devices,M-46974,810.72,In Stock
+Resistor Model 3908,Display,Stores and supplies energy,Bosch,M-73173,262.38,Pre-Order
+Inductor Model 7694,Power Source,Adjusts resistance,Sony,M-99068,287.49,Out of Stock
+Capacitor Model 5585,Switch,Allows current in one direction,Bosch,M-41212,103.52,Pre-Order
+Wi-Fi Module Model 1993,Energy Source,Adjusts resistance,Bosch,M-30019,840.58,Pre-Order
+Resistor Model 9319,Cooling Device,Allows current in one direction,Samsung,M-25550,992.65,Pre-Order
+Sensor Model 7487,Active Component,Generates oscillating signals,Sony,M-94453,433.89,In Stock
+LCD Display Model 9636,Safety Device,Limits current flow,Texas Instruments,M-15868,21.54,In Stock
+Switch Model 7980,Display,Amplifies signals,Honeywell,M-63278,776.03,In Stock
+Circuit Breaker Model 7395,Output Device,Manually controls circuits,Texas Instruments,M-59101,603.8,In Stock
+Resistor Model 8832,Safety Device,Controls systems in IoT and embedded projects,Honeywell,M-22915,990.32,In Stock
+Transistor Model 7353,Safety Device,Displays visual information,Philips,M-95478,709.19,Pre-Order
+Microphone Model 1651,Switch,Controls systems in IoT and embedded projects,Analog Devices,M-62781,144.14,In Stock
+Relay Model 6457,Switch,Converts electrical signals to sound,Analog Devices,M-28283,309.56,Pre-Order
+Microphone Model 7675,Communication Module,Manually controls circuits,Philips,M-27973,386.87,Pre-Order
+Oscillator Model 3322,Actuator,Emits light,Philips,M-28116,207.62,Out of Stock
+Connector Model 1031,Switch,Emits light,Samsung,M-79221,41.92,Pre-Order
+Relay Model 1385,Energy Conversion,Amplifies signals,Sony,M-92588,922.76,In Stock
+Oscillator Model 8208,Input Device,Stores magnetic energy,Analog Devices,M-24575,667.25,Out of Stock
+Fan Model 7558,Input Device,Amplifies or switches signals,LG,M-53722,924.37,Pre-Order
+Battery Model 8094,Output Device,Adjusts resistance,Philips,M-25414,419.82,Out of Stock
+Power Supply Model 2652,Cooling Device,Stores magnetic energy,Honeywell,M-73359,416.59,Out of Stock
+Inverter Model 1165,Semiconductor Device,Adjusts resistance,Panasonic,M-26223,106.05,Out of Stock
+Inverter Model 5224,Integrated Circuit,Stores magnetic energy,Analog Devices,M-32704,831.55,Out of Stock
+Capacitor Model 7874,Integrated Circuit,Controls systems in IoT and embedded projects,Texas Instruments,M-77504,9.4,In Stock
+Power Supply Model 5559,Semiconductor Device,Amplifies signals,Panasonic,M-32639,55.6,Pre-Order
+Connector Model 6639,Energy Source,Amplifies signals,LG,M-83649,870.6,In Stock
+Relay Model 4865,Cooling Device,Detects physical phenomena,Samsung,M-76095,329.03,In Stock
+Diode Model 4778,Communication Module,Captures sound signals,Analog Devices,M-40079,590.09,In Stock
+Motor Model 5747,Energy Conversion,Manually controls circuits,Bosch,M-28846,43.84,Out of Stock
+Connector Model 3362,Output Device,Electromechanical switch,LG,M-13929,533.08,Out of Stock
+Power Supply Model 4144,Control Device,Limits current flow,Bosch,M-21630,152.48,In Stock
+Transistor Model 4021,Semiconductor Device,Captures sound signals,Samsung,M-14942,699.3,Pre-Order
+Oscillator Model 6107,Power Source,Limits current flow,STMicroelectronics,M-51390,714.85,Out of Stock
+Solar Panel Model 6359,Semiconductor Device,Manually controls circuits,STMicroelectronics,M-52884,825.97,In Stock
+Potentiometer Model 1826,Integrated Circuit,Generates oscillating signals,Texas Instruments,M-50467,447.11,Pre-Order
+Bluetooth Module Model 9404,Power Source,Stores and supplies energy,LG,M-80925,617.34,Out of Stock
+Microcontroller Model 6920,Integrated Circuit,Generates oscillating signals,Bosch,M-45442,438.03,Pre-Order
+Amplifier Model 8281,Communication Module,Converts electrical signals to sound,Honeywell,M-46661,71.94,Pre-Order
+LCD Display Model 9975,Switch,Stores and supplies energy,Sony,M-11969,793.25,In Stock
+Speaker Model 1368,Energy Source,Stores magnetic energy,Panasonic,M-14666,959.58,In Stock
+Amplifier Model 5489,Input Device,Displays visual information,Analog Devices,M-52114,504.16,In Stock
+Potentiometer Model 6815,Power Source,Amplifies signals,Bosch,M-36054,750.19,Pre-Order
+Solar Panel Model 1152,Passive Component,Stores electrical energy,STMicroelectronics,M-22922,93.08,Out of Stock
+Charger Model 9113,Active Component,Limits current flow,Texas Instruments,M-43789,487.36,In Stock
+Transistor Model 1458,Control Device,Amplifies or switches signals,LG,M-61559,489.39,Pre-Order
+Bluetooth Module Model 4310,Power Source,Emits light,Philips,M-89098,679.99,Pre-Order
+Speaker Model 1211,Actuator,Amplifies or switches signals,LG,M-35447,174.42,In Stock
+Diode Model 2056,Passive Component,Generates oscillating signals,Panasonic,M-25489,807.63,Pre-Order
+Resistor Model 2129,Passive Component,Stores and supplies energy,Panasonic,M-23320,769.04,Out of Stock
+Oscillator Model 6861,Safety Device,Amplifies or switches signals,Bosch,M-84032,200.02,Out of Stock
+Battery Model 7346,Actuator,Amplifies or switches signals,Honeywell,M-68119,784.55,In Stock
+Capacitor Model 2812,Passive Component,Amplifies signals,Bosch,M-19157,865.14,In Stock
+Charger Model 2868,Cooling Device,Amplifies signals,STMicroelectronics,M-85963,567.97,Out of Stock
+Motor Model 2063,Sensor,Amplifies signals,Bosch,M-90280,626.37,In Stock
+Motor Model 5908,Active Component,Emits light,Panasonic,M-18248,902.63,Pre-Order
+Thermostat Model 9872,Passive Component,Stores and supplies energy,Texas Instruments,M-66778,439.15,In Stock
+Bluetooth Module Model 7099,Passive Component,Generates oscillating signals,Bosch,M-77641,922.48,Pre-Order
+Transistor Model 6215,Safety Device,Controls systems in IoT and embedded projects,Philips,M-19294,874.26,Out of Stock
+Fan Model 3656,Safety Device,Stores electrical energy,Samsung,M-88509,581.71,Pre-Order
+Microphone Model 1636,Energy Conversion,Adjusts resistance,LG,M-37274,159.13,In Stock
+Battery Model 9785,Energy Source,Detects physical phenomena,LG,M-18864,994.17,Pre-Order
+Thermostat Model 5259,Semiconductor Device,Manually controls circuits,Panasonic,M-87161,947.38,Out of Stock
+Bluetooth Module Model 8249,Energy Conversion,Controls systems in IoT and embedded projects,LG,M-95649,676.79,Pre-Order
+Diode Model 4658,Passive Component,Limits current flow,Bosch,M-56999,744.44,In Stock
+Inverter Model 8798,Switch,Manually controls circuits,LG,M-47096,874.92,Pre-Order
+Resistor Model 6178,Integrated Circuit,Amplifies or switches signals,Samsung,M-35220,559.49,Out of Stock
+Diode Model 9751,Integrated Circuit,Displays visual information,Texas Instruments,M-23261,583.17,Pre-Order
+Potentiometer Model 6957,Semiconductor Device,Electromechanical switch,Philips,M-15472,378.05,Pre-Order
+LCD Display Model 7313,Sensor,Electromechanical switch,LG,M-39638,521.23,In Stock
+Sensor Model 2230,Switch,Stores electrical energy,Bosch,M-69820,392.47,In Stock
+Fan Model 1901,Semiconductor Device,Captures sound signals,Analog Devices,M-75863,109.66,In Stock
+Inverter Model 5530,Input Device,Emits light,Bosch,M-27851,269.26,Pre-Order
+Fuse Model 5818,Switch,Adjusts resistance,Analog Devices,M-86380,322.35,In Stock
+Ethernet Module Model 3297,Semiconductor Device,Amplifies signals,Philips,M-75998,124.61,Pre-Order
+Diode Model 8031,Actuator,Allows current in one direction,Philips,M-81438,683.95,Out of Stock
+Ethernet Module Model 7161,Display,Converts electrical signals to sound,Philips,M-44913,96.63,Pre-Order
+Power Supply Model 4013,Power Source,Electromechanical switch,Honeywell,M-31259,665.2,Pre-Order
+LCD Display Model 9666,Cooling Device,Stores electrical energy,Panasonic,M-38017,297.48,In Stock
+Charger Model 3567,Sensor,Emits light,Bosch,M-59647,656.91,In Stock
+Amplifier Model 1121,Safety Device,Converts electrical signals to sound,Analog Devices,M-69144,789.43,Out of Stock
+Connector Model 7502,Communication Module,Controls systems in IoT and embedded projects,STMicroelectronics,M-75566,347.27,In Stock
+Motor Model 8366,Sensor,Displays visual information,Texas Instruments,M-70098,621.07,Pre-Order
+Microcontroller Model 5932,Switch,Stores electrical energy,Texas Instruments,M-16711,391.79,Pre-Order
+Fuse Model 7275,Output Device,Amplifies or switches signals,Bosch,M-63958,238.45,In Stock
+Charger Model 5735,Safety Device,Detects physical phenomena,Panasonic,M-66968,373.35,Out of Stock
+Resistor Model 7756,Semiconductor Device,Manually controls circuits,Bosch,M-30444,335.33,Pre-Order
+Thermostat Model 9892,Input Device,Stores electrical energy,Samsung,M-99822,333.44,In Stock
+Speaker Model 1965,Output Device,Stores and supplies energy,STMicroelectronics,M-65811,844.92,Out of Stock
+Thermostat Model 2516,Display,Amplifies or switches signals,Texas Instruments,M-55180,568.23,Pre-Order
+Inductor Model 7779,Power Source,Converts electrical signals to sound,Analog Devices,M-90988,903.73,Pre-Order
+LED Model 2727,Input Device,Allows current in one direction,Sony,M-10649,830.74,In Stock
+Inverter Model 6832,Energy Conversion,Stores electrical energy,Honeywell,M-31505,839.55,In Stock
+Transistor Model 7455,Input Device,Converts electrical signals to sound,Honeywell,M-97748,733.29,Pre-Order
+Connector Model 8644,Control Device,Controls systems in IoT and embedded projects,LG,M-44805,91.4,Pre-Order
+Battery Model 4264,Communication Module,Captures sound signals,Samsung,M-46978,574.1,Out of Stock
+Speaker Model 6485,Active Component,Limits current flow,Honeywell,M-64153,249.85,Pre-Order
+LED Model 6680,Switch,Converts electrical signals to sound,Sony,M-26269,249.18,Out of Stock
+Solar Panel Model 2447,Energy Source,Manually controls circuits,Philips,M-87005,622.37,Pre-Order
+LCD Display Model 2251,Integrated Circuit,Amplifies signals,STMicroelectronics,M-20565,330.04,Out of Stock
+Amplifier Model 1066,Semiconductor Device,Electromechanical switch,Honeywell,M-48517,1.91,Out of Stock
+Inductor Model 2020,Control Device,Detects physical phenomena,Samsung,M-91338,417.38,In Stock
+Microphone Model 3770,Active Component,Electromechanical switch,Honeywell,M-93477,512.42,In Stock
+Charger Model 4958,Output Device,Converts electrical signals to sound,Bosch,M-50927,695.78,In Stock
+Transistor Model 3806,Energy Source,Controls systems in IoT and embedded projects,Panasonic,M-69236,755.2,Out of Stock
+Battery Model 5289,Semiconductor Device,Displays visual information,Samsung,M-59785,949.14,In Stock
+Battery Model 8439,Integrated Circuit,Limits current flow,LG,M-85365,315.37,Out of Stock
+Fuse Model 5060,Active Component,Generates oscillating signals,Texas Instruments,M-91750,591.16,In Stock
+Connector Model 7134,Semiconductor Device,Controls systems in IoT and embedded projects,Analog Devices,M-90432,219.11,Pre-Order
+Ethernet Module Model 6146,Active Component,Amplifies or switches signals,Philips,M-90651,645.88,Pre-Order
+Ethernet Module Model 8286,Energy Conversion,Adjusts resistance,STMicroelectronics,M-70285,466.54,Out of Stock
+Relay Model 5590,Input Device,Displays visual information,Sony,M-13577,1.11,In Stock
+Capacitor Model 5746,Input Device,Stores and supplies energy,Philips,M-95158,240.04,In Stock
+Power Supply Model 2899,Actuator,Generates oscillating signals,Sony,M-98459,920.48,Pre-Order
+Microphone Model 6607,Input Device,Stores magnetic energy,Philips,M-19300,231.28,Pre-Order
+Potentiometer Model 9953,Sensor,Limits current flow,Analog Devices,M-54226,945.09,Out of Stock
+Sensor Model 4185,Semiconductor Device,Limits current flow,Samsung,M-60277,607.69,In Stock
+Microcontroller Model 1445,Communication Module,Captures sound signals,Panasonic,M-58025,868.15,In Stock
+Battery Model 1710,Actuator,Captures sound signals,Analog Devices,M-23456,219.47,Out of Stock
+Inverter Model 8541,Communication Module,Stores electrical energy,Sony,M-48835,600.74,Pre-Order
+Potentiometer Model 8769,Power Source,Limits current flow,LG,M-85003,138.9,Out of Stock
+Sensor Model 4912,Energy Source,Amplifies or switches signals,Bosch,M-48985,944.79,In Stock
+Power Supply Model 1795,Control Device,Adjusts resistance,Texas Instruments,M-52981,105.41,Out of Stock
+Switch Model 6489,Energy Source,Controls systems in IoT and embedded projects,Philips,M-54615,714.55,Pre-Order
+Relay Model 2132,Semiconductor Device,Controls systems in IoT and embedded projects,STMicroelectronics,M-60223,854.86,In Stock
+Wi-Fi Module Model 1917,Control Device,Adjusts resistance,Analog Devices,M-48318,249.03,Out of Stock
+Sensor Model 5905,Cooling Device,Captures sound signals,Philips,M-14960,310.99,Out of Stock
+Circuit Breaker Model 6509,Communication Module,Amplifies or switches signals,STMicroelectronics,M-18769,41.65,Pre-Order
+Battery Model 2236,Input Device,Emits light,Bosch,M-51473,876.3,Out of Stock
+Solar Panel Model 8718,Power Source,Converts electrical signals to sound,Samsung,M-57866,955.63,Out of Stock
+Potentiometer Model 5984,Sensor,Stores and supplies energy,Texas Instruments,M-40281,221.14,Out of Stock
+Microphone Model 3180,Energy Conversion,Amplifies or switches signals,Philips,M-79818,227.09,In Stock
+Thermostat Model 1650,Safety Device,Controls systems in IoT and embedded projects,Panasonic,M-85700,694.44,Pre-Order
+Microcontroller Model 9280,Safety Device,Stores and supplies energy,Philips,M-62768,910.74,Out of Stock
+Resistor Model 5118,Integrated Circuit,Adjusts resistance,Honeywell,M-78425,459.71,Pre-Order
+Connector Model 6894,Control Device,Emits light,Samsung,M-48780,120.78,In Stock
+Solar Panel Model 9642,Control Device,Amplifies or switches signals,Samsung,M-98813,779.77,In Stock
+LCD Display Model 9047,Actuator,Generates oscillating signals,Bosch,M-32035,983.19,Out of Stock
+Potentiometer Model 6220,Energy Source,Emits light,Texas Instruments,M-75856,505.45,In Stock
+Thermostat Model 2211,Output Device,Converts electrical signals to sound,Bosch,M-72270,331.17,Pre-Order
+Fuse Model 1134,Passive Component,Adjusts resistance,LG,M-69806,47.96,Out of Stock
+Sensor Model 7199,Sensor,Amplifies or switches signals,Sony,M-71355,303.81,Out of Stock
+Capacitor Model 8269,Energy Source,Captures sound signals,LG,M-32136,814.23,In Stock
+LED Model 1294,Communication Module,Detects physical phenomena,STMicroelectronics,M-20838,234.92,In Stock
+LED Model 6566,Safety Device,Adjusts resistance,Texas Instruments,M-53742,34.13,Out of Stock
+Microcontroller Model 8286,Input Device,Stores magnetic energy,Texas Instruments,M-12996,450.48,Out of Stock
+Oscillator Model 9375,Sensor,Generates oscillating signals,STMicroelectronics,M-46824,101.15,Out of Stock
+Fuse Model 5062,Energy Conversion,Stores and supplies energy,Philips,M-41656,97.53,In Stock
+Battery Model 9687,Power Source,Stores magnetic energy,Philips,M-36730,473.64,In Stock
+Inductor Model 8580,Semiconductor Device,Allows current in one direction,Honeywell,M-68626,963.15,Out of Stock
+Inverter Model 4308,Display,Electromechanical switch,Samsung,M-30313,223.34,In Stock
+Motor Model 3372,Power Source,Stores and supplies energy,LG,M-77329,331.13,In Stock
+Charger Model 2838,Integrated Circuit,Electromechanical switch,Bosch,M-15839,295.01,Pre-Order
+Inverter Model 7497,Semiconductor Device,Controls systems in IoT and embedded projects,STMicroelectronics,M-10499,700.93,Pre-Order
+Transistor Model 7679,Integrated Circuit,Electromechanical switch,Samsung,M-39446,450.65,Pre-Order
+Wi-Fi Module Model 8920,Power Source,Emits light,Sony,M-27848,359.58,Pre-Order
+Inductor Model 4341,Integrated Circuit,Captures sound signals,Samsung,M-89677,923.35,In Stock
+Bluetooth Module Model 3629,Cooling Device,Adjusts resistance,Sony,M-41025,634.79,Pre-Order
+Inverter Model 3018,Input Device,Generates oscillating signals,STMicroelectronics,M-43342,955.22,Out of Stock
+Microcontroller Model 1582,Display,Detects physical phenomena,Honeywell,M-16957,529.19,In Stock
+Bluetooth Module Model 2764,Integrated Circuit,Generates oscillating signals,Philips,M-83613,950.34,Out of Stock
+Ethernet Module Model 3215,Semiconductor Device,Electromechanical switch,Philips,M-37433,650.81,Out of Stock
+Switch Model 7470,Passive Component,Generates oscillating signals,Panasonic,M-52572,775.99,In Stock
+Motor Model 9804,Energy Source,Allows current in one direction,Samsung,M-94815,365.18,In Stock
+Wi-Fi Module Model 4977,Actuator,Stores electrical energy,STMicroelectronics,M-33927,378.02,Out of Stock
+Inductor Model 9690,Switch,Emits light,STMicroelectronics,M-77035,708.17,Out of Stock
+Speaker Model 6512,Output Device,Limits current flow,STMicroelectronics,M-26415,574.72,Out of Stock
+Battery Model 9481,Sensor,Stores and supplies energy,STMicroelectronics,M-22833,657.63,Out of Stock
+LCD Display Model 1732,Passive Component,Amplifies or switches signals,STMicroelectronics,M-46697,2.67,Pre-Order
+Speaker Model 2594,Output Device,Emits light,Texas Instruments,M-43218,980.36,Out of Stock
+Resistor Model 8421,Semiconductor Device,Stores magnetic energy,Analog Devices,M-44680,819.96,Out of Stock
+Speaker Model 8182,Sensor,Displays visual information,Panasonic,M-69875,124.06,Pre-Order
+Power Supply Model 4435,Communication Module,Amplifies or switches signals,Sony,M-69516,281.26,In Stock
+Resistor Model 6497,Integrated Circuit,Limits current flow,Analog Devices,M-94333,184.67,Out of Stock
+Inductor Model 7004,Switch,Generates oscillating signals,Analog Devices,M-49941,230.41,Pre-Order
+Sensor Model 2693,Actuator,Stores electrical energy,Texas Instruments,M-37203,171.38,In Stock
+Resistor Model 6516,Power Source,Stores magnetic energy,STMicroelectronics,M-82415,732.56,In Stock
+Battery Model 4350,Energy Source,Limits current flow,Samsung,M-12057,553.26,In Stock
+Wi-Fi Module Model 2754,Control Device,Converts electrical signals to sound,Honeywell,M-59660,627.73,Out of Stock
+Capacitor Model 6075,Safety Device,Converts electrical signals to sound,Panasonic,M-54147,595.02,Pre-Order
+Relay Model 6906,Passive Component,Amplifies or switches signals,Sony,M-67020,299.06,Pre-Order
+LED Model 6013,Switch,Adjusts resistance,Bosch,M-35775,751.62,Pre-Order
+Switch Model 4290,Control Device,Manually controls circuits,Analog Devices,M-33432,396.58,In Stock
+Fan Model 8490,Cooling Device,Amplifies or switches signals,LG,M-48161,919.92,In Stock
+Potentiometer Model 5682,Active Component,Displays visual information,STMicroelectronics,M-45180,88.22,In Stock
+Potentiometer Model 6009,Input Device,Generates oscillating signals,Texas Instruments,M-50149,183.14,Pre-Order
+Capacitor Model 4659,Communication Module,Controls systems in IoT and embedded projects,Samsung,M-66921,813.05,Out of Stock
+Microcontroller Model 5452,Safety Device,Generates oscillating signals,Philips,M-30917,48.97,Out of Stock
+Relay Model 5957,Semiconductor Device,Allows current in one direction,Honeywell,M-57337,750.26,Pre-Order
+Circuit Breaker Model 4244,Control Device,Displays visual information,STMicroelectronics,M-10230,664.28,Out of Stock
+Capacitor Model 1458,Energy Source,Allows current in one direction,Sony,M-81660,319.78,Pre-Order
+Inverter Model 5416,Semiconductor Device,Amplifies signals,Analog Devices,M-59252,420.81,Pre-Order
+Diode Model 5460,Actuator,Amplifies signals,Samsung,M-50819,203.51,In Stock
+Oscillator Model 5613,Active Component,Amplifies or switches signals,Panasonic,M-54139,703.77,Pre-Order
+Bluetooth Module Model 3633,Semiconductor Device,Captures sound signals,Panasonic,M-84587,133.97,Pre-Order
+Battery Model 1292,Energy Conversion,Amplifies signals,Texas Instruments,M-79742,17.08,Pre-Order
+Power Supply Model 4851,Energy Source,Adjusts resistance,STMicroelectronics,M-26437,912.8,In Stock
+Inductor Model 9985,Power Source,Limits current flow,Sony,M-94417,97.27,In Stock
+LCD Display Model 1742,Passive Component,Allows current in one direction,Bosch,M-95665,794.28,Pre-Order
+Transistor Model 7550,Display,Allows current in one direction,Texas Instruments,M-23505,101.61,Out of Stock
+LCD Display Model 4613,Control Device,Captures sound signals,Analog Devices,M-74839,6.38,Pre-Order
+Inverter Model 2793,Cooling Device,Detects physical phenomena,Analog Devices,M-64917,841.3,Pre-Order
+Speaker Model 6901,Power Source,Limits current flow,Texas Instruments,M-63396,243.34,Pre-Order
+Sensor Model 1600,Cooling Device,Limits current flow,Samsung,M-74581,991.65,Out of Stock
+Resistor Model 7435,Cooling Device,Amplifies signals,Philips,M-15250,241.25,Pre-Order
+Fuse Model 7503,Energy Conversion,Stores electrical energy,Panasonic,M-99522,681.84,In Stock
+Diode Model 2843,Safety Device,Emits light,Honeywell,M-96934,30.23,Pre-Order
+Sensor Model 1345,Output Device,Displays visual information,Analog Devices,M-82067,605.62,In Stock
+Bluetooth Module Model 6881,Energy Source,Emits light,Texas Instruments,M-81013,663.03,Out of Stock
+Bluetooth Module Model 5982,Energy Conversion,Manually controls circuits,Philips,M-84409,329.39,Pre-Order
+Bluetooth Module Model 6923,Cooling Device,Amplifies or switches signals,Philips,M-75049,572.35,Out of Stock
+Amplifier Model 7633,Energy Source,Electromechanical switch,Texas Instruments,M-35133,153.73,Out of Stock
+Amplifier Model 2109,Switch,Stores and supplies energy,LG,M-88175,878.95,Pre-Order
+Thermostat Model 8783,Switch,Stores and supplies energy,STMicroelectronics,M-28860,772.08,Pre-Order
+Relay Model 4873,Display,Amplifies signals,Analog Devices,M-68973,966.79,Pre-Order
+Inverter Model 3150,Energy Source,Stores electrical energy,STMicroelectronics,M-51356,625.54,In Stock
+Diode Model 4993,Power Source,Amplifies or switches signals,Analog Devices,M-73108,390.36,Out of Stock
+Potentiometer Model 6173,Energy Conversion,Converts electrical signals to sound,Samsung,M-47308,159.81,In Stock
+Speaker Model 5280,Display,Stores and supplies energy,Samsung,M-19175,53.53,In Stock
+Fan Model 8416,Cooling Device,Manually controls circuits,Philips,M-62254,806.94,Out of Stock
+Fan Model 4350,Communication Module,Emits light,LG,M-34161,79.99,Pre-Order
+Solar Panel Model 4366,Display,Generates oscillating signals,LG,M-35648,858.79,In Stock
+Speaker Model 7844,Energy Source,Adjusts resistance,STMicroelectronics,M-85424,844.84,Out of Stock
+Transistor Model 1555,Active Component,Limits current flow,Samsung,M-80688,888.88,Pre-Order
+Speaker Model 6643,Actuator,Converts electrical signals to sound,Texas Instruments,M-52075,69.23,Out of Stock
+LCD Display Model 5342,Passive Component,Manually controls circuits,Honeywell,M-71054,247.24,In Stock
+Inverter Model 3486,Actuator,Emits light,Philips,M-67527,67.54,Out of Stock
+Motor Model 5202,Integrated Circuit,Stores and supplies energy,LG,M-48673,135.76,In Stock
+Diode Model 1346,Passive Component,Allows current in one direction,Panasonic,M-17819,105.36,Out of Stock
+LED Model 8688,Integrated Circuit,Displays visual information,Sony,M-71823,769.51,In Stock
+Connector Model 5548,Safety Device,Stores electrical energy,Honeywell,M-83217,84.51,Out of Stock
+Solar Panel Model 7839,Input Device,Captures sound signals,Samsung,M-74995,526.32,Out of Stock
+Fuse Model 1200,Actuator,Stores and supplies energy,STMicroelectronics,M-47720,640.81,Pre-Order
+Battery Model 3094,Passive Component,Captures sound signals,LG,M-25297,568.28,Pre-Order
+Power Supply Model 3840,Energy Source,Manually controls circuits,Bosch,M-18033,121.28,In Stock
+Connector Model 3887,Power Source,Amplifies or switches signals,LG,M-60868,100.38,In Stock
+Circuit Breaker Model 4168,Safety Device,Stores and supplies energy,STMicroelectronics,M-95597,42.38,In Stock
+Speaker Model 1592,Input Device,Adjusts resistance,LG,M-27600,556.17,In Stock
+Amplifier Model 6562,Safety Device,Electromechanical switch,Honeywell,M-30446,459.3,Pre-Order
+Amplifier Model 6498,Energy Source,Stores and supplies energy,Bosch,M-28743,195.46,In Stock
+Diode Model 2084,Semiconductor Device,Generates oscillating signals,Honeywell,M-66693,546.04,In Stock
+Bluetooth Module Model 6078,Passive Component,Generates oscillating signals,Philips,M-36843,361.24,Out of Stock
+Wi-Fi Module Model 9119,Display,Manually controls circuits,Panasonic,M-65969,894.14,In Stock
+Transistor Model 7727,Power Source,Detects physical phenomena,Samsung,M-57095,975.68,Out of Stock
+Microphone Model 3116,Communication Module,Stores magnetic energy,STMicroelectronics,M-59930,790.64,Out of Stock
+Circuit Breaker Model 6764,Actuator,Amplifies or switches signals,STMicroelectronics,M-11250,992.43,In Stock
+Solar Panel Model 9784,Output Device,Generates oscillating signals,Bosch,M-90555,692.03,Pre-Order
+Transistor Model 9306,Power Source,Controls systems in IoT and embedded projects,Philips,M-25528,620.05,Pre-Order
+Amplifier Model 3036,Actuator,Manually controls circuits,Texas Instruments,M-20179,536.69,Pre-Order
+Wi-Fi Module Model 3003,Passive Component,Amplifies or switches signals,Philips,M-29669,346.23,Out of Stock
+Solar Panel Model 4433,Energy Conversion,Converts electrical signals to sound,Analog Devices,M-20891,566.83,In Stock
+Switch Model 2060,Safety Device,Allows current in one direction,Philips,M-79166,148.6,Out of Stock
+Inductor Model 9832,Energy Conversion,Emits light,STMicroelectronics,M-79135,33.35,In Stock
+Solar Panel Model 8466,Energy Source,Limits current flow,Philips,M-73364,249.8,Pre-Order
+Amplifier Model 1954,Passive Component,Manually controls circuits,Panasonic,M-55438,635.49,In Stock
+Bluetooth Module Model 3653,Communication Module,Limits current flow,LG,M-88638,263.75,Pre-Order
+Transistor Model 9232,Input Device,Limits current flow,Analog Devices,M-32540,471.66,In Stock
+Microcontroller Model 7084,Active Component,Emits light,Texas Instruments,M-22041,313.25,In Stock
+Fan Model 5502,Passive Component,Limits current flow,Texas Instruments,M-43159,744.69,Out of Stock
+Ethernet Module Model 1270,Power Source,Emits light,Panasonic,M-45417,784.61,Pre-Order
+Thermostat Model 3893,Passive Component,Amplifies or switches signals,Sony,M-84909,504.29,Out of Stock
+Amplifier Model 6167,Output Device,Stores magnetic energy,Texas Instruments,M-76923,372.47,Pre-Order
+Microphone Model 6316,Cooling Device,Electromechanical switch,LG,M-67770,655.12,Out of Stock
+LED Model 7746,Sensor,Amplifies signals,Panasonic,M-98863,314.39,Pre-Order
+Diode Model 1524,Cooling Device,Detects physical phenomena,Sony,M-86432,460.01,Out of Stock
+Wi-Fi Module Model 2070,Display,Generates oscillating signals,Texas Instruments,M-35791,587.01,Out of Stock
+Inverter Model 5876,Communication Module,Limits current flow,Sony,M-81161,897.01,Out of Stock
+Resistor Model 1541,Passive Component,Emits light,Honeywell,M-94612,201.9,Pre-Order
+Microphone Model 8641,Energy Source,Captures sound signals,Honeywell,M-24256,424.32,Pre-Order
+Inverter Model 3232,Energy Source,Amplifies signals,Analog Devices,M-65718,298.33,Pre-Order
+Bluetooth Module Model 6057,Cooling Device,Stores magnetic energy,Honeywell,M-55946,419.82,In Stock
+Connector Model 8882,Energy Source,Adjusts resistance,STMicroelectronics,M-53020,983.61,Out of Stock
+Inverter Model 3047,Input Device,Allows current in one direction,Philips,M-46119,785.26,In Stock
+LCD Display Model 4100,Output Device,Generates oscillating signals,STMicroelectronics,M-71813,693.85,Out of Stock
+Inverter Model 7616,Actuator,Emits light,LG,M-71648,91.07,Out of Stock
+Wi-Fi Module Model 1632,Actuator,Generates oscillating signals,Analog Devices,M-78553,175.24,In Stock
+Charger Model 3113,Integrated Circuit,Amplifies or switches signals,Sony,M-26813,112.74,Out of Stock
+Connector Model 2686,Semiconductor Device,Allows current in one direction,Philips,M-25926,942.11,Pre-Order
+Power Supply Model 5017,Semiconductor Device,Emits light,Samsung,M-84870,960.62,Pre-Order
+Transistor Model 5201,Power Source,Adjusts resistance,STMicroelectronics,M-28053,404.68,Pre-Order
+Bluetooth Module Model 9288,Output Device,Amplifies signals,Sony,M-36593,804.0,Out of Stock
+Speaker Model 3025,Power Source,Manually controls circuits,STMicroelectronics,M-96972,958.61,In Stock
+Inductor Model 4963,Energy Source,Manually controls circuits,Sony,M-98423,642.31,In Stock
+Resistor Model 9626,Cooling Device,Generates oscillating signals,Panasonic,M-25204,168.29,In Stock
+Circuit Breaker Model 7583,Passive Component,Stores magnetic energy,Panasonic,M-63590,586.82,Out of Stock
+Capacitor Model 2861,Sensor,Manually controls circuits,Bosch,M-33528,725.77,Out of Stock
+Inverter Model 2493,Switch,Emits light,STMicroelectronics,M-56121,712.15,Pre-Order
+Inverter Model 7825,Power Source,Emits light,Bosch,M-26430,607.22,Out of Stock
+Ethernet Module Model 8814,Output Device,Stores magnetic energy,Philips,M-55172,717.39,Out of Stock
+Sensor Model 4406,Active Component,Stores electrical energy,Philips,M-25846,931.5,In Stock
+Relay Model 4005,Passive Component,Stores electrical energy,Bosch,M-70753,862.28,Pre-Order
+Transistor Model 2290,Energy Conversion,Stores magnetic energy,LG,M-97603,66.27,In Stock
+Wi-Fi Module Model 8332,Input Device,Converts electrical signals to sound,Samsung,M-16468,436.85,In Stock
+Diode Model 3754,Safety Device,Limits current flow,LG,M-42647,573.68,Out of Stock
+Microcontroller Model 6444,Cooling Device,Amplifies signals,Honeywell,M-98615,937.72,Out of Stock
+Capacitor Model 1744,Input Device,Adjusts resistance,Analog Devices,M-31608,459.66,In Stock
+LCD Display Model 6554,Active Component,Controls systems in IoT and embedded projects,Sony,M-76422,137.28,Pre-Order
+Speaker Model 7552,Input Device,Displays visual information,LG,M-97490,572.3,Out of Stock
+Speaker Model 3941,Integrated Circuit,Stores and supplies energy,Sony,M-92669,436.05,Pre-Order
+Speaker Model 9001,Semiconductor Device,Stores and supplies energy,Sony,M-60003,451.03,Pre-Order
+Capacitor Model 3112,Safety Device,Generates oscillating signals,LG,M-64842,861.16,In Stock
+Resistor Model 5337,Active Component,Converts electrical signals to sound,Panasonic,M-62178,237.93,In Stock
+Speaker Model 7770,Safety Device,Generates oscillating signals,Bosch,M-39446,56.75,In Stock
+LCD Display Model 8456,Display,Generates oscillating signals,Analog Devices,M-87696,839.77,In Stock
+Resistor Model 8243,Control Device,Limits current flow,Samsung,M-47107,181.22,Out of Stock
+Oscillator Model 5374,Switch,Stores magnetic energy,STMicroelectronics,M-46849,929.25,Pre-Order
+Ethernet Module Model 8446,Integrated Circuit,Detects physical phenomena,Texas Instruments,M-82358,462.98,In Stock
+Ethernet Module Model 3970,Switch,Stores electrical energy,Texas Instruments,M-14181,318.64,Out of Stock
+Connector Model 8254,Active Component,Emits light,Texas Instruments,M-92530,139.58,Out of Stock
+Amplifier Model 1772,Passive Component,Stores and supplies energy,Panasonic,M-38394,692.02,In Stock
+Speaker Model 4830,Switch,Captures sound signals,Sony,M-82573,294.11,Out of Stock
+Battery Model 6371,Input Device,Emits light,Sony,M-88401,392.46,In Stock
+Connector Model 6869,Switch,Stores and supplies energy,Sony,M-19532,131.49,Out of Stock
+Power Supply Model 3446,Actuator,Limits current flow,STMicroelectronics,M-74309,136.43,In Stock
+Inductor Model 6446,Power Source,Amplifies or switches signals,Analog Devices,M-91699,278.73,Out of Stock
+Wi-Fi Module Model 6200,Display,Displays visual information,Panasonic,M-99188,507.75,Out of Stock
+Battery Model 3778,Semiconductor Device,Stores electrical energy,Sony,M-76362,669.6,Out of Stock
+Ethernet Module Model 1790,Display,Amplifies or switches signals,Bosch,M-18706,38.26,Pre-Order
+Circuit Breaker Model 3724,Passive Component,Stores electrical energy,STMicroelectronics,M-61300,731.33,Pre-Order
+Inverter Model 1486,Active Component,Emits light,STMicroelectronics,M-53725,231.5,Pre-Order
+Potentiometer Model 6748,Active Component,Displays visual information,LG,M-45956,79.87,Pre-Order
+LED Model 7541,Display,Electromechanical switch,Panasonic,M-90689,252.84,Pre-Order
+Circuit Breaker Model 4750,Passive Component,Adjusts resistance,Panasonic,M-11739,254.05,Out of Stock
+LCD Display Model 2904,Cooling Device,Manually controls circuits,LG,M-56007,961.27,In Stock
+Power Supply Model 6442,Semiconductor Device,Stores and supplies energy,STMicroelectronics,M-90958,49.71,In Stock
+Amplifier Model 7974,Display,Stores magnetic energy,Bosch,M-94098,97.39,In Stock
+Battery Model 8468,Integrated Circuit,Controls systems in IoT and embedded projects,Philips,M-59203,412.39,Pre-Order
+Thermostat Model 6506,Energy Conversion,Amplifies signals,Philips,M-63403,610.98,Pre-Order
+Power Supply Model 3494,Sensor,Generates oscillating signals,Analog Devices,M-32498,407.88,In Stock
+Capacitor Model 3992,Input Device,Allows current in one direction,STMicroelectronics,M-68812,453.79,Pre-Order
+Diode Model 8815,Sensor,Adjusts resistance,Sony,M-87406,898.85,In Stock
+Diode Model 6933,Sensor,Displays visual information,Panasonic,M-81704,393.37,Out of Stock
+Amplifier Model 4825,Energy Conversion,Converts electrical signals to sound,STMicroelectronics,M-64858,622.9,Out of Stock
+Bluetooth Module Model 1815,Control Device,Detects physical phenomena,Sony,M-61026,331.19,Out of Stock
+Potentiometer Model 9884,Active Component,Amplifies or switches signals,LG,M-87975,579.78,Pre-Order
+Charger Model 1237,Active Component,Stores and supplies energy,Texas Instruments,M-96500,698.41,Pre-Order
+Power Supply Model 7197,Control Device,Stores and supplies energy,Philips,M-56776,691.63,Out of Stock
+Resistor Model 2820,Active Component,Electromechanical switch,Sony,M-17807,619.07,In Stock
+Microphone Model 7993,Passive Component,Manually controls circuits,LG,M-24766,928.41,In Stock
+Wi-Fi Module Model 5001,Sensor,Converts electrical signals to sound,Panasonic,M-45190,783.92,In Stock
+Sensor Model 3258,Switch,Detects physical phenomena,LG,M-13015,336.95,Out of Stock
+Microphone Model 8887,Display,Stores magnetic energy,Honeywell,M-68542,973.24,In Stock
+Bluetooth Module Model 9726,Communication Module,Detects physical phenomena,Panasonic,M-20944,571.17,Out of Stock
+Amplifier Model 4988,Actuator,Limits current flow,Philips,M-62789,407.49,Out of Stock
+Microcontroller Model 2751,Power Source,Limits current flow,Philips,M-17988,312.05,Out of Stock
+Diode Model 7678,Cooling Device,Captures sound signals,Texas Instruments,M-11805,939.62,Out of Stock
+Fuse Model 6422,Passive Component,Stores electrical energy,Samsung,M-51879,556.95,Pre-Order
+Diode Model 2268,Switch,Converts electrical signals to sound,Texas Instruments,M-91063,648.99,Out of Stock
+Fuse Model 3991,Control Device,Detects physical phenomena,STMicroelectronics,M-89261,109.52,In Stock
+Solar Panel Model 6945,Safety Device,Displays visual information,Panasonic,M-38904,765.77,In Stock
+Thermostat Model 9872,Safety Device,Generates oscillating signals,Analog Devices,M-14919,37.04,Out of Stock
+Capacitor Model 3434,Actuator,Generates oscillating signals,Bosch,M-57582,954.78,In Stock
+LCD Display Model 2702,Power Source,Stores electrical energy,Honeywell,M-19161,753.51,Pre-Order
+Relay Model 3747,Integrated Circuit,Controls systems in IoT and embedded projects,Honeywell,M-40378,958.12,In Stock
+Wi-Fi Module Model 4667,Control Device,Converts electrical signals to sound,Samsung,M-73463,995.04,Pre-Order
+Potentiometer Model 8912,Power Source,Manually controls circuits,Sony,M-22190,359.85,Out of Stock
+Bluetooth Module Model 5041,Control Device,Detects physical phenomena,Bosch,M-24441,252.26,In Stock
+Motor Model 1934,Communication Module,Manually controls circuits,Honeywell,M-77314,291.59,Out of Stock
+Fan Model 7177,Cooling Device,Stores and supplies energy,STMicroelectronics,M-56447,368.35,Pre-Order
+Resistor Model 4342,Power Source,Amplifies signals,STMicroelectronics,M-84515,423.46,Out of Stock
+Solar Panel Model 9634,Switch,Amplifies signals,Philips,M-44767,980.34,In Stock
+Wi-Fi Module Model 1328,Power Source,Manually controls circuits,Philips,M-40852,57.01,In Stock
+Diode Model 3595,Energy Conversion,Stores and supplies energy,STMicroelectronics,M-17040,168.31,In Stock
+Sensor Model 1990,Communication Module,Amplifies or switches signals,Panasonic,M-82712,164.17,In Stock
+Inverter Model 6488,Display,Controls systems in IoT and embedded projects,Philips,M-25665,950.9,Out of Stock
+LED Model 5943,Cooling Device,Stores magnetic energy,Panasonic,M-42232,972.65,Out of Stock
+Relay Model 4942,Semiconductor Device,Adjusts resistance,Texas Instruments,M-47912,273.11,Out of Stock
+Circuit Breaker Model 1381,Semiconductor Device,Stores and supplies energy,Honeywell,M-43666,31.35,In Stock
+Diode Model 6961,Active Component,Stores magnetic energy,LG,M-30821,650.28,In Stock
+Microphone Model 7122,Sensor,Generates oscillating signals,Honeywell,M-46395,362.22,In Stock
+Bluetooth Module Model 3137,Semiconductor Device,Generates oscillating signals,LG,M-87254,876.88,In Stock
+LED Model 1701,Communication Module,Stores electrical energy,LG,M-69112,227.23,In Stock
+Switch Model 9226,Energy Source,Adjusts resistance,LG,M-23192,957.44,In Stock
+Bluetooth Module Model 9448,Input Device,Captures sound signals,STMicroelectronics,M-63724,511.4,Pre-Order
+Bluetooth Module Model 5468,Output Device,Adjusts resistance,STMicroelectronics,M-62656,295.6,In Stock
+Microphone Model 4562,Switch,Stores and supplies energy,Texas Instruments,M-75275,372.03,Out of Stock
+Inverter Model 1827,Communication Module,Amplifies signals,LG,M-13655,162.01,Pre-Order
+Connector Model 9310,Power Source,Electromechanical switch,Texas Instruments,M-93620,729.66,Out of Stock
+Battery Model 3441,Display,Stores and supplies energy,Philips,M-21814,431.14,In Stock
+Power Supply Model 8551,Power Source,Electromechanical switch,Analog Devices,M-41640,68.69,Pre-Order
+LED Model 4471,Control Device,Captures sound signals,Sony,M-25678,522.48,Out of Stock
+Charger Model 9216,Actuator,Limits current flow,Bosch,M-71290,420.56,Out of Stock
+Connector Model 4111,Energy Source,Stores and supplies energy,Analog Devices,M-20886,266.17,In Stock
+Amplifier Model 5031,Semiconductor Device,Electromechanical switch,LG,M-96474,104.48,In Stock
+Battery Model 1597,Semiconductor Device,Stores and supplies energy,LG,M-17923,414.3,Pre-Order
+LED Model 6160,Communication Module,Adjusts resistance,STMicroelectronics,M-68380,524.06,Out of Stock
+Oscillator Model 6511,Cooling Device,Stores and supplies energy,Philips,M-33806,5.18,Out of Stock
+Microcontroller Model 5954,Passive Component,Manually controls circuits,Analog Devices,M-64297,181.33,Pre-Order
+Amplifier Model 9271,Sensor,Converts electrical signals to sound,Analog Devices,M-84750,387.27,Out of Stock
+Inverter Model 4472,Control Device,Stores electrical energy,Bosch,M-33150,4.02,Pre-Order
+Wi-Fi Module Model 5211,Energy Conversion,Generates oscillating signals,Texas Instruments,M-51312,258.98,Out of Stock
+Motor Model 8335,Communication Module,Generates oscillating signals,STMicroelectronics,M-51683,213.32,In Stock
+Diode Model 3222,Energy Source,Generates oscillating signals,Panasonic,M-99595,714.13,Out of Stock
+Battery Model 7434,Display,Emits light,Panasonic,M-78677,853.95,Out of Stock
+Resistor Model 2355,Actuator,Stores and supplies energy,Bosch,M-97648,372.04,Pre-Order
+Microphone Model 7525,Energy Source,Emits light,Bosch,M-58748,903.89,In Stock
+Transistor Model 1178,Energy Conversion,Limits current flow,Bosch,M-57140,62.16,Out of Stock
+Connector Model 8230,Passive Component,Captures sound signals,Honeywell,M-97374,617.77,Pre-Order
+Potentiometer Model 2475,Energy Source,Generates oscillating signals,Analog Devices,M-79124,917.88,In Stock
+Resistor Model 1206,Sensor,Amplifies or switches signals,Samsung,M-48826,645.47,In Stock
+Motor Model 6729,Switch,Emits light,Honeywell,M-16696,789.69,Out of Stock
+Battery Model 8248,Display,Detects physical phenomena,Texas Instruments,M-24962,337.63,Pre-Order
+Relay Model 4229,Control Device,Limits current flow,Honeywell,M-40878,387.88,In Stock
+LED Model 7668,Actuator,Amplifies or switches signals,Texas Instruments,M-81783,65.36,In Stock
+LED Model 7021,Active Component,Displays visual information,Bosch,M-88997,406.33,Out of Stock
+Diode Model 6636,Safety Device,Electromechanical switch,Honeywell,M-95801,900.12,In Stock
+Sensor Model 8208,Semiconductor Device,Detects physical phenomena,LG,M-30193,626.39,Pre-Order
+Inverter Model 6341,Integrated Circuit,Displays visual information,Philips,M-31084,621.63,Out of Stock
+Thermostat Model 7306,Energy Conversion,Converts electrical signals to sound,Texas Instruments,M-82323,885.16,Out of Stock
+Wi-Fi Module Model 1526,Active Component,Stores electrical energy,Panasonic,M-22475,699.45,Out of Stock
+Bluetooth Module Model 7306,Semiconductor Device,Amplifies or switches signals,Panasonic,M-96041,943.69,Pre-Order
+Charger Model 1255,Switch,Amplifies signals,Honeywell,M-69349,335.0,Out of Stock
+LCD Display Model 3877,Sensor,Amplifies signals,STMicroelectronics,M-62142,213.07,In Stock
+Oscillator Model 1394,Safety Device,Adjusts resistance,STMicroelectronics,M-23685,290.09,Pre-Order
+Fan Model 2472,Power Source,Displays visual information,Philips,M-57927,264.89,Pre-Order
+Inverter Model 2483,Actuator,Stores and supplies energy,Texas Instruments,M-42821,671.76,Pre-Order
+Oscillator Model 6956,Integrated Circuit,Adjusts resistance,LG,M-97808,108.83,In Stock
+LCD Display Model 6899,Output Device,Electromechanical switch,Panasonic,M-47039,950.55,In Stock
+Transistor Model 8878,Actuator,Electromechanical switch,STMicroelectronics,M-27907,974.79,In Stock
+Inductor Model 8721,Input Device,Converts electrical signals to sound,Samsung,M-72988,538.64,Pre-Order
+Circuit Breaker Model 2768,Display,Emits light,Sony,M-30896,730.85,Pre-Order
+Power Supply Model 1354,Active Component,Stores electrical energy,Honeywell,M-35999,419.4,In Stock
+Inductor Model 6575,Communication Module,Limits current flow,Bosch,M-43901,10.65,Pre-Order
+Capacitor Model 5471,Sensor,Displays visual information,Panasonic,M-93025,354.27,Out of Stock
+Sensor Model 5027,Energy Source,Captures sound signals,Samsung,M-81842,155.99,In Stock
+Battery Model 2286,Safety Device,Amplifies or switches signals,Philips,M-21051,222.33,Pre-Order
+Inductor Model 8594,Display,Controls systems in IoT and embedded projects,Honeywell,M-65984,721.78,Pre-Order
+Microphone Model 8408,Control Device,Manually controls circuits,Sony,M-96980,528.33,Pre-Order
+Connector Model 2392,Energy Conversion,Converts electrical signals to sound,Panasonic,M-34870,337.83,Pre-Order
+Microcontroller Model 6612,Safety Device,Displays visual information,Analog Devices,M-62397,397.1,In Stock
+Fuse Model 8573,Input Device,Displays visual information,Analog Devices,M-64655,530.86,In Stock
+Fan Model 4996,Input Device,Adjusts resistance,Sony,M-82035,287.86,Out of Stock
+Charger Model 3485,Power Source,Stores electrical energy,LG,M-98240,281.96,In Stock
+LCD Display Model 3575,Integrated Circuit,Electromechanical switch,LG,M-24927,436.09,Out of Stock
+Power Supply Model 8665,Control Device,Electromechanical switch,LG,M-41993,607.08,In Stock
+Diode Model 7410,Switch,Converts electrical signals to sound,Honeywell,M-82906,495.09,In Stock
+Ethernet Module Model 7884,Active Component,Stores and supplies energy,Bosch,M-17183,528.7,Out of Stock
+Speaker Model 1824,Active Component,Stores magnetic energy,Sony,M-31580,930.35,In Stock
+Bluetooth Module Model 4642,Switch,Amplifies or switches signals,Honeywell,M-55467,934.06,Pre-Order
+Microphone Model 8511,Communication Module,Converts electrical signals to sound,Panasonic,M-88830,788.27,In Stock
+Battery Model 4539,Energy Source,Adjusts resistance,Honeywell,M-46983,108.75,Pre-Order
+Ethernet Module Model 6823,Energy Conversion,Amplifies or switches signals,Sony,M-53315,41.74,Pre-Order
+Motor Model 7990,Semiconductor Device,Controls systems in IoT and embedded projects,Bosch,M-80027,520.31,Out of Stock
+LCD Display Model 8074,Output Device,Amplifies or switches signals,STMicroelectronics,M-34769,939.5,In Stock
+LED Model 1419,Energy Source,Emits light,Philips,M-83278,136.86,In Stock
+Ethernet Module Model 1310,Integrated Circuit,Stores magnetic energy,LG,M-36660,56.31,Pre-Order
+Transistor Model 5526,Safety Device,Limits current flow,Philips,M-49675,213.56,Out of Stock
+Amplifier Model 8754,Passive Component,Manually controls circuits,Analog Devices,M-23286,939.37,In Stock
+Potentiometer Model 6158,Output Device,Controls systems in IoT and embedded projects,Honeywell,M-98326,330.28,Pre-Order
+Power Supply Model 1723,Control Device,Stores electrical energy,Bosch,M-96385,529.93,In Stock
+LED Model 5727,Safety Device,Electromechanical switch,STMicroelectronics,M-99630,779.67,Out of Stock
+Motor Model 5538,Safety Device,Amplifies or switches signals,Sony,M-82542,204.55,Pre-Order
+Diode Model 3035,Integrated Circuit,Manually controls circuits,Honeywell,M-15478,975.63,In Stock
+Capacitor Model 6844,Active Component,Stores and supplies energy,Samsung,M-31815,519.09,Pre-Order
+Capacitor Model 5622,Active Component,Captures sound signals,STMicroelectronics,M-55068,424.97,In Stock
+Transistor Model 1581,Energy Conversion,Detects physical phenomena,STMicroelectronics,M-59593,656.14,Out of Stock
+Connector Model 7807,Sensor,Stores electrical energy,Samsung,M-86671,838.62,Pre-Order
+Relay Model 3358,Energy Conversion,Amplifies signals,Philips,M-62513,171.91,Pre-Order
+Motor Model 8436,Actuator,Adjusts resistance,STMicroelectronics,M-40574,100.97,Pre-Order
+Oscillator Model 7713,Sensor,Detects physical phenomena,Texas Instruments,M-81769,792.74,In Stock
+Sensor Model 5323,Cooling Device,Manually controls circuits,Sony,M-20856,88.26,Out of Stock
+Relay Model 9515,Energy Source,Generates oscillating signals,Texas Instruments,M-16405,617.0,Out of Stock
+Wi-Fi Module Model 2663,Energy Conversion,Generates oscillating signals,Philips,M-67876,407.93,In Stock
+Charger Model 4179,Control Device,Electromechanical switch,STMicroelectronics,M-81773,101.69,Out of Stock
+Battery Model 9235,Energy Conversion,Captures sound signals,STMicroelectronics,M-77986,264.65,Out of Stock
+Bluetooth Module Model 5253,Energy Conversion,Allows current in one direction,LG,M-75088,423.62,Out of Stock
+Sensor Model 2956,Energy Source,Manually controls circuits,STMicroelectronics,M-68020,288.49,Out of Stock
+Charger Model 4028,Input Device,Stores and supplies energy,Samsung,M-71706,611.66,Pre-Order
+Oscillator Model 8912,Safety Device,Emits light,Texas Instruments,M-78702,302.09,Pre-Order
+Bluetooth Module Model 4819,Active Component,Captures sound signals,Analog Devices,M-95426,536.97,Pre-Order
+Circuit Breaker Model 4901,Actuator,Generates oscillating signals,STMicroelectronics,M-77649,89.78,Out of Stock
+LCD Display Model 5479,Safety Device,Converts electrical signals to sound,Analog Devices,M-65328,10.54,Out of Stock
+Bluetooth Module Model 5199,Energy Source,Displays visual information,Philips,M-33079,135.57,Out of Stock
+Thermostat Model 8615,Cooling Device,Converts electrical signals to sound,Sony,M-12461,141.11,Pre-Order
+LCD Display Model 9655,Integrated Circuit,Amplifies signals,Panasonic,M-29927,905.75,In Stock
+Battery Model 8384,Active Component,Stores electrical energy,STMicroelectronics,M-18855,779.29,Pre-Order
+Microcontroller Model 4260,Cooling Device,Converts electrical signals to sound,Panasonic,M-22531,583.96,Pre-Order
+Microphone Model 7465,Communication Module,Converts electrical signals to sound,Samsung,M-67749,816.03,In Stock
+Microcontroller Model 6170,Active Component,Stores electrical energy,STMicroelectronics,M-65176,314.72,In Stock
+Transistor Model 9054,Switch,Detects physical phenomena,Panasonic,M-50598,682.34,In Stock
+Transistor Model 4429,Safety Device,Converts electrical signals to sound,STMicroelectronics,M-66637,418.92,In Stock
+Microphone Model 1219,Semiconductor Device,Stores magnetic energy,Honeywell,M-38911,118.49,Out of Stock
+Inductor Model 6602,Display,Detects physical phenomena,Sony,M-98117,397.53,Pre-Order
+Switch Model 1855,Actuator,Stores and supplies energy,Analog Devices,M-56477,290.91,In Stock
+Inductor Model 6721,Control Device,Stores electrical energy,Panasonic,M-15112,318.1,Pre-Order
+Fan Model 9559,Communication Module,Generates oscillating signals,Analog Devices,M-76093,936.13,Out of Stock
+Power Supply Model 1852,Energy Conversion,Generates oscillating signals,Panasonic,M-46685,528.73,Out of Stock
+Inverter Model 8755,Safety Device,Adjusts resistance,Philips,M-18760,238.61,Out of Stock
+Speaker Model 6817,Safety Device,Allows current in one direction,Bosch,M-10043,277.3,Pre-Order
+Inductor Model 7570,Integrated Circuit,Adjusts resistance,Philips,M-83609,627.46,Out of Stock
+Microcontroller Model 9143,Communication Module,Captures sound signals,Samsung,M-58483,632.16,Out of Stock
+Potentiometer Model 8748,Display,Generates oscillating signals,Sony,M-40630,224.33,Pre-Order
+Switch Model 5089,Energy Source,Displays visual information,Texas Instruments,M-50191,455.99,Out of Stock
+Speaker Model 5683,Passive Component,Detects physical phenomena,Analog Devices,M-31884,737.48,Pre-Order
+LCD Display Model 5352,Input Device,Allows current in one direction,Bosch,M-63421,638.8,In Stock
+Fuse Model 6577,Cooling Device,Captures sound signals,Honeywell,M-52815,314.99,Out of Stock
+Power Supply Model 7083,Input Device,Amplifies or switches signals,Samsung,M-27658,790.48,In Stock
+LCD Display Model 9768,Energy Source,Detects physical phenomena,Analog Devices,M-21933,438.94,In Stock
+Amplifier Model 9224,Control Device,Stores and supplies energy,Sony,M-11330,729.98,Out of Stock
+Fuse Model 1603,Communication Module,Manually controls circuits,Texas Instruments,M-11933,168.64,Pre-Order
+Ethernet Module Model 9523,Output Device,Adjusts resistance,Sony,M-17889,114.31,Pre-Order
+Amplifier Model 2138,Actuator,Limits current flow,Honeywell,M-52939,601.75,In Stock
+Amplifier Model 6508,Actuator,Generates oscillating signals,Samsung,M-97794,443.3,Out of Stock
+Fuse Model 6393,Energy Conversion,Amplifies or switches signals,Sony,M-87701,818.22,Pre-Order
+Solar Panel Model 4239,Energy Conversion,Adjusts resistance,Panasonic,M-56798,950.17,Pre-Order
+Battery Model 9832,Switch,Stores electrical energy,LG,M-41761,819.03,In Stock
+Capacitor Model 2729,Passive Component,Converts electrical signals to sound,Samsung,M-10927,688.74,Out of Stock
+Connector Model 9295,Energy Source,Adjusts resistance,Texas Instruments,M-79334,71.92,Out of Stock
+Speaker Model 8761,Switch,Allows current in one direction,Analog Devices,M-41339,138.79,In Stock
+Circuit Breaker Model 3642,Actuator,Amplifies or switches signals,Analog Devices,M-36606,58.87,In Stock
+Fan Model 8469,Passive Component,Amplifies or switches signals,Analog Devices,M-86778,687.87,Out of Stock
+Inverter Model 7068,Semiconductor Device,Amplifies or switches signals,Sony,M-30454,986.51,Out of Stock
+Sensor Model 6817,Power Source,Captures sound signals,STMicroelectronics,M-91687,154.81,Pre-Order
+Microphone Model 3197,Switch,Limits current flow,STMicroelectronics,M-84714,628.99,Pre-Order
+Power Supply Model 2530,Safety Device,Adjusts resistance,Samsung,M-13407,12.98,Out of Stock
+Switch Model 5438,Passive Component,Manually controls circuits,Panasonic,M-68071,69.57,In Stock
+Bluetooth Module Model 4768,Passive Component,Captures sound signals,Texas Instruments,M-24460,254.49,Pre-Order
+Speaker Model 9182,Energy Source,Stores electrical energy,Panasonic,M-98379,629.68,In Stock
+LED Model 6947,Display,Captures sound signals,LG,M-46414,3.03,In Stock
+LED Model 4627,Power Source,Amplifies signals,Panasonic,M-29855,252.57,In Stock
+Speaker Model 6511,Energy Conversion,Converts electrical signals to sound,LG,M-44300,214.57,In Stock
+LED Model 7691,Passive Component,Manually controls circuits,Honeywell,M-30915,496.81,Pre-Order
+Battery Model 3479,Active Component,Limits current flow,Honeywell,M-25500,259.48,Out of Stock
+Bluetooth Module Model 7828,Energy Source,Converts electrical signals to sound,Samsung,M-14542,781.63,Pre-Order
+Solar Panel Model 8566,Communication Module,Generates oscillating signals,Honeywell,M-15746,449.65,Pre-Order
+Charger Model 4725,Power Source,Converts electrical signals to sound,Sony,M-96767,826.33,Out of Stock
+Capacitor Model 9390,Input Device,Stores electrical energy,Bosch,M-52287,463.27,In Stock
+Inverter Model 2785,Safety Device,Converts electrical signals to sound,Panasonic,M-81890,157.15,Out of Stock
+Potentiometer Model 6331,Actuator,Controls systems in IoT and embedded projects,STMicroelectronics,M-36321,140.76,Pre-Order
+Capacitor Model 9604,Cooling Device,Electromechanical switch,Panasonic,M-35016,49.04,In Stock
+Battery Model 1444,Passive Component,Controls systems in IoT and embedded projects,Bosch,M-14259,542.9,Out of Stock
+Power Supply Model 3318,Display,Adjusts resistance,Analog Devices,M-98946,320.48,Out of Stock
+Wi-Fi Module Model 1955,Control Device,Displays visual information,Bosch,M-63676,948.98,In Stock
+Sensor Model 9546,Energy Conversion,Emits light,Samsung,M-70871,717.52,Out of Stock
+Microcontroller Model 2964,Power Source,Captures sound signals,STMicroelectronics,M-81853,404.74,Out of Stock
+Power Supply Model 3512,Cooling Device,Electromechanical switch,LG,M-24958,313.51,In Stock
+Ethernet Module Model 3313,Semiconductor Device,Emits light,Samsung,M-89267,973.05,In Stock
+Battery Model 1267,Actuator,Stores and supplies energy,Samsung,M-93519,722.11,In Stock
+Speaker Model 5794,Communication Module,Allows current in one direction,Sony,M-49957,546.71,Out of Stock
+Microphone Model 2356,Semiconductor Device,Amplifies signals,STMicroelectronics,M-64565,213.2,Pre-Order
+Transistor Model 8244,Output Device,Stores and supplies energy,Texas Instruments,M-82776,778.69,In Stock
+Inverter Model 7911,Display,Detects physical phenomena,Sony,M-88786,126.72,Pre-Order
+Motor Model 6397,Display,Displays visual information,Panasonic,M-41315,464.05,Out of Stock
+Power Supply Model 3250,Switch,Generates oscillating signals,Panasonic,M-80993,377.82,Out of Stock
+Capacitor Model 2195,Actuator,Amplifies or switches signals,Philips,M-45049,170.08,Pre-Order
+Oscillator Model 4851,Switch,Limits current flow,Analog Devices,M-78369,697.0,Pre-Order
+Battery Model 3622,Sensor,Allows current in one direction,Sony,M-14770,429.89,Out of Stock
+Charger Model 6693,Safety Device,Electromechanical switch,Honeywell,M-36134,328.79,Out of Stock
+Microphone Model 3206,Cooling Device,Allows current in one direction,Samsung,M-60649,393.89,Out of Stock
+Thermostat Model 6207,Display,Adjusts resistance,Samsung,M-58785,470.4,Out of Stock
+Amplifier Model 8334,Output Device,Generates oscillating signals,Philips,M-42490,786.05,Pre-Order
+Relay Model 4371,Actuator,Amplifies signals,Bosch,M-64237,17.85,Out of Stock
+Bluetooth Module Model 4423,Energy Conversion,Stores magnetic energy,Bosch,M-50644,789.82,Pre-Order
+Battery Model 1739,Actuator,Amplifies signals,Analog Devices,M-96099,998.24,In Stock
+Resistor Model 6450,Power Source,Limits current flow,LG,M-22915,625.72,Out of Stock
+Microcontroller Model 4212,Control Device,Adjusts resistance,Samsung,M-65112,578.79,In Stock
+Battery Model 8748,Semiconductor Device,Amplifies signals,Sony,M-77970,870.33,Out of Stock
+Capacitor Model 9921,Energy Conversion,Controls systems in IoT and embedded projects,LG,M-92538,502.67,In Stock
+Fan Model 4988,Cooling Device,Controls systems in IoT and embedded projects,Panasonic,M-34525,200.57,Pre-Order
+Battery Model 8608,Energy Conversion,Controls systems in IoT and embedded projects,Sony,M-40211,478.01,Out of Stock
+Circuit Breaker Model 3814,Power Source,Controls systems in IoT and embedded projects,Sony,M-18971,935.94,Out of Stock
+Transistor Model 8703,Energy Source,Stores and supplies energy,Bosch,M-10962,940.59,Out of Stock
+Charger Model 6872,Display,Controls systems in IoT and embedded projects,Samsung,M-94920,757.97,Pre-Order
+Wi-Fi Module Model 3186,Power Source,Emits light,Texas Instruments,M-78836,948.47,Out of Stock
+Inverter Model 4303,Input Device,Amplifies or switches signals,Texas Instruments,M-51640,597.62,Pre-Order
+Thermostat Model 3366,Integrated Circuit,Controls systems in IoT and embedded projects,STMicroelectronics,M-34644,294.25,In Stock
+Circuit Breaker Model 5870,Control Device,Limits current flow,Bosch,M-17486,502.44,Out of Stock
+Capacitor Model 6736,Integrated Circuit,Amplifies or switches signals,Bosch,M-65501,58.05,In Stock
+Microphone Model 9368,Integrated Circuit,Stores magnetic energy,Texas Instruments,M-78196,139.06,Out of Stock
+Diode Model 5103,Cooling Device,Stores electrical energy,Samsung,M-90830,673.23,In Stock
+Switch Model 7548,Integrated Circuit,Generates oscillating signals,Texas Instruments,M-91435,451.61,Pre-Order
+LCD Display Model 7675,Active Component,Allows current in one direction,Honeywell,M-27208,991.23,Out of Stock
+Bluetooth Module Model 4998,Energy Source,Generates oscillating signals,LG,M-40708,388.63,In Stock
+Transistor Model 3597,Active Component,Generates oscillating signals,Texas Instruments,M-23498,909.11,In Stock
+Microphone Model 5245,Actuator,Displays visual information,Philips,M-51518,45.4,In Stock
+Connector Model 1542,Input Device,Detects physical phenomena,Samsung,M-78124,258.77,Pre-Order
+Inductor Model 5326,Cooling Device,Stores and supplies energy,Honeywell,M-31148,385.19,Out of Stock
+Capacitor Model 9084,Cooling Device,Stores and supplies energy,Samsung,M-62793,422.55,In Stock
+Motor Model 4573,Passive Component,Allows current in one direction,Panasonic,M-81451,398.98,Out of Stock
+Inverter Model 1579,Actuator,Amplifies signals,LG,M-40693,700.69,In Stock
+Inverter Model 4881,Sensor,Detects physical phenomena,STMicroelectronics,M-26560,385.45,In Stock
+Capacitor Model 8696,Switch,Stores and supplies energy,Texas Instruments,M-27128,711.34,Pre-Order
+LCD Display Model 9399,Communication Module,Amplifies or switches signals,Texas Instruments,M-56062,523.99,Pre-Order
+Thermostat Model 1503,Control Device,Stores magnetic energy,Sony,M-18902,158.49,Pre-Order
+Fan Model 4033,Active Component,Limits current flow,LG,M-52096,482.32,In Stock
+Oscillator Model 2664,Semiconductor Device,Adjusts resistance,Analog Devices,M-55219,462.3,In Stock
+Microphone Model 4671,Passive Component,Generates oscillating signals,Sony,M-65863,958.25,Pre-Order
+Fan Model 9444,Control Device,Generates oscillating signals,Sony,M-59690,374.17,In Stock
+Thermostat Model 4612,Energy Source,Limits current flow,STMicroelectronics,M-59791,382.63,Out of Stock
+Thermostat Model 9091,Active Component,Electromechanical switch,Philips,M-37381,864.4,In Stock
+Motor Model 9340,Actuator,Controls systems in IoT and embedded projects,Bosch,M-14718,266.22,In Stock
+Microcontroller Model 6538,Display,Limits current flow,Samsung,M-10974,478.19,Out of Stock
+Microcontroller Model 5490,Sensor,Amplifies signals,Panasonic,M-63424,298.04,In Stock
+Potentiometer Model 9049,Power Source,Manually controls circuits,Texas Instruments,M-94499,1.75,Out of Stock
+Potentiometer Model 1171,Input Device,Emits light,Analog Devices,M-31193,313.38,In Stock
+Resistor Model 6852,Cooling Device,Stores and supplies energy,Texas Instruments,M-77372,660.26,Out of Stock
+Thermostat Model 3223,Control Device,Converts electrical signals to sound,LG,M-23361,809.27,Pre-Order
+Amplifier Model 5771,Integrated Circuit,Allows current in one direction,Bosch,M-68346,873.67,Out of Stock
+Power Supply Model 4212,Control Device,Stores electrical energy,Sony,M-95976,819.09,Pre-Order
+Speaker Model 9467,Actuator,Allows current in one direction,Panasonic,M-20260,130.8,In Stock
+Ethernet Module Model 6015,Safety Device,Converts electrical signals to sound,Panasonic,M-36742,893.42,In Stock
+Fuse Model 5365,Control Device,Amplifies signals,Honeywell,M-63526,109.17,Out of Stock
+Speaker Model 2957,Active Component,Amplifies signals,Sony,M-76369,560.81,Out of Stock
+Diode Model 1683,Safety Device,Amplifies or switches signals,Philips,M-95676,877.34,Out of Stock
+Microphone Model 5006,Energy Source,Emits light,Texas Instruments,M-55660,804.06,In Stock
+Switch Model 6687,Energy Source,Limits current flow,Analog Devices,M-65654,792.84,Pre-Order
+LCD Display Model 5936,Passive Component,Converts electrical signals to sound,Sony,M-39333,514.39,In Stock
+Relay Model 1659,Sensor,Amplifies or switches signals,Texas Instruments,M-28549,417.44,Out of Stock
+Capacitor Model 4566,Input Device,Stores magnetic energy,Philips,M-35253,843.92,In Stock
+Power Supply Model 8194,Passive Component,Adjusts resistance,Sony,M-44645,957.14,Out of Stock
+Thermostat Model 6118,Communication Module,Manually controls circuits,Sony,M-55269,987.57,In Stock
+Inductor Model 7583,Integrated Circuit,Adjusts resistance,Honeywell,M-45408,389.31,Pre-Order
+Connector Model 8883,Passive Component,Displays visual information,Sony,M-65733,161.43,Out of Stock
+Relay Model 1747,Switch,Limits current flow,Analog Devices,M-52223,541.03,In Stock
+LCD Display Model 2950,Active Component,Controls systems in IoT and embedded projects,Bosch,M-20644,989.23,Out of Stock
+Speaker Model 7601,Input Device,Adjusts resistance,Samsung,M-83295,702.98,In Stock
+Ethernet Module Model 1019,Display,Detects physical phenomena,Panasonic,M-37972,496.3,Out of Stock
+Fan Model 8069,Output Device,Emits light,Sony,M-55633,506.86,In Stock
+Switch Model 5735,Energy Source,Amplifies signals,Philips,M-29758,249.59,In Stock
+Battery Model 4428,Energy Conversion,Adjusts resistance,Philips,M-53507,948.09,In Stock
+Amplifier Model 6851,Semiconductor Device,Emits light,Sony,M-81539,685.27,Pre-Order
+Thermostat Model 6186,Power Source,Amplifies signals,Texas Instruments,M-96676,455.47,Out of Stock
+Relay Model 5379,Output Device,Stores and supplies energy,Bosch,M-68150,181.72,Pre-Order
+Capacitor Model 1596,Safety Device,Detects physical phenomena,Honeywell,M-47771,279.51,Pre-Order
+Wi-Fi Module Model 2881,Sensor,Captures sound signals,Bosch,M-11812,293.57,Out of Stock
+Bluetooth Module Model 6247,Output Device,Amplifies or switches signals,Honeywell,M-77184,174.63,Pre-Order
+Ethernet Module Model 8948,Output Device,Stores magnetic energy,Sony,M-36027,62.04,Out of Stock
+Ethernet Module Model 8838,Active Component,Stores and supplies energy,Texas Instruments,M-37040,129.62,Out of Stock
+Potentiometer Model 1113,Integrated Circuit,Allows current in one direction,Analog Devices,M-87256,0.61,Out of Stock
+Microphone Model 4876,Input Device,Emits light,Texas Instruments,M-87091,664.48,Out of Stock
+Transistor Model 2418,Input Device,Displays visual information,Panasonic,M-60889,953.02,Pre-Order
+Potentiometer Model 7527,Active Component,Stores and supplies energy,Analog Devices,M-36789,429.49,In Stock
+Inductor Model 2942,Display,Stores electrical energy,Panasonic,M-18160,408.78,Pre-Order
+Bluetooth Module Model 3637,Integrated Circuit,Converts electrical signals to sound,Texas Instruments,M-32044,881.83,Pre-Order
+Fan Model 1633,Actuator,Manually controls circuits,Analog Devices,M-78473,792.33,Pre-Order
+Solar Panel Model 4804,Integrated Circuit,Stores electrical energy,Philips,M-35179,776.08,Out of Stock
+Ethernet Module Model 1332,Control Device,Converts electrical signals to sound,Bosch,M-22143,159.44,Pre-Order
+Motor Model 9926,Safety Device,Stores and supplies energy,Honeywell,M-76939,752.11,In Stock
+Sensor Model 4473,Passive Component,Generates oscillating signals,Analog Devices,M-56799,888.08,In Stock
+Microcontroller Model 1065,Energy Conversion,Amplifies or switches signals,LG,M-79649,542.24,Out of Stock
+Inductor Model 3545,Energy Source,Stores electrical energy,Honeywell,M-40776,668.6,Out of Stock
+Solar Panel Model 7056,Display,Generates oscillating signals,Panasonic,M-81196,439.47,Out of Stock
+Bluetooth Module Model 5436,Semiconductor Device,Converts electrical signals to sound,Samsung,M-76664,634.7,Out of Stock
+Sensor Model 5938,Safety Device,Stores magnetic energy,LG,M-34371,559.38,Out of Stock
+Switch Model 7021,Communication Module,Detects physical phenomena,Texas Instruments,M-60421,663.16,In Stock
+Switch Model 2229,Input Device,Stores magnetic energy,Sony,M-80463,511.28,Pre-Order
+Ethernet Module Model 5745,Semiconductor Device,Emits light,Sony,M-70923,972.01,Out of Stock
+LED Model 7988,Switch,Manually controls circuits,Honeywell,M-63074,34.55,Pre-Order
+Resistor Model 5186,Sensor,Emits light,Philips,M-90280,944.63,Pre-Order
+Wi-Fi Module Model 9511,Input Device,Electromechanical switch,Samsung,M-34690,182.7,Pre-Order
+Circuit Breaker Model 8551,Safety Device,Captures sound signals,Bosch,M-49844,962.16,Out of Stock
+Power Supply Model 7458,Cooling Device,Electromechanical switch,Sony,M-97771,699.28,In Stock
+LED Model 4224,Energy Source,Captures sound signals,Bosch,M-15640,489.43,Out of Stock
+Sensor Model 3761,Integrated Circuit,Limits current flow,Honeywell,M-42133,472.81,Out of Stock
+Solar Panel Model 1835,Communication Module,Displays visual information,Analog Devices,M-87902,373.68,Pre-Order
+Oscillator Model 2583,Output Device,Stores electrical energy,Samsung,M-40972,985.52,Pre-Order
